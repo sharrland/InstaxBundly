@@ -1,0 +1,1754 @@
+InvoiceNo,Tanggal,Tahun,Bulan,Hari,Kategori,Nama_Produk,Lokasi_Toko,Metode_Bayar,Harga_Satuan,Qty,Diskon_IDR,Total_Penjualan
+TR0001,1/1/2025,2025,1,Wednesday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0001,1/1/2025,2025,1,Wednesday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0001,1/1/2025,2025,1,Wednesday,Aksesoris,Camera Case / Bag,Website,Kartu Kredit,150000,2,0,300000
+TR0002,1/1/2025,2025,1,Wednesday,Kamera,Instax Wide 300,Shopee Mall,Kartu Kredit,1800000,1,180000,1620000
+TR0002,1/1/2025,2025,1,Wednesday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0003,1/1/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0003,1/1/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0003,1/1/2025,2025,1,Wednesday,Aksesoris,Camera Case / Bag,Surabaya Branch,Paylater,150000,1,7500,142500
+TR0004,1/1/2025,2025,1,Wednesday,Aksesoris,Instax Photo Album,Jakarta Official Store,Paylater,75000,2,15000,135000
+TR0004,1/1/2025,2025,1,Wednesday,Film,Instax Square Film (10s),Jakarta Official Store,Transfer Bank,150000,1,15000,135000
+TR0005,1/1/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0005,1/1/2025,2025,1,Wednesday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0005,1/1/2025,2025,1,Wednesday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0006,1/1/2025,2025,1,Wednesday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0006,1/1/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0006,1/1/2025,2025,1,Wednesday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,5,0,250000
+TR0007,1/1/2025,2025,1,Wednesday,Film,Instax Square Film (10s),Tokopedia Official,Paylater,150000,2,30000,270000
+TR0007,1/1/2025,2025,1,Wednesday,Kamera,Instax Square SQ1,Tokopedia Official,Kartu Kredit,1900000,1,0,1900000
+TR0008,1/2/2025,2025,1,Thursday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0008,1/2/2025,2025,1,Thursday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0008,1/2/2025,2025,1,Thursday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,5,37500,712500
+TR0009,1/2/2025,2025,1,Thursday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0009,1/2/2025,2025,1,Thursday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0010,1/2/2025,2025,1,Thursday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0010,1/2/2025,2025,1,Thursday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0011,1/2/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,,0,2900000
+TR0011,1/2/2025,2025,1,Thursday,Film,Instax Mini Film (20s),Jakarta Official Store,Kartu Kredit,185000,2,0,370000
+TR0012,1/2/2025,2025,1,Thursday,Kamera,Instax Wide 300,Tokopedia Official,Transfer Bank,1800000,1,0,1800000
+TR0012,1/2/2025,2025,1,Thursday,Aksesoris,Acrylic Frame,Tokopedia Official,Paylater,50000,4,0,200000
+TR0013,1/2/2025,2025,1,Thursday,Aksesoris,Camera Case / Bag,Surabaya Branch,Transfer Bank,150000,2,0,300000
+TR0013,1/2/2025,2025,1,Thursday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0014,1/2/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0014,1/2/2025,2025,1,Thursday,Aksesoris,Acrylic Frame,surabaya branch,Transfer Bank,50000,,0,50000
+TR0015,1/2/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0015,1/2/2025,2025,1,Thursday,Film,Instax Mini Film (10s),Shopee Mall,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0015,1/2/2025,2025,1,Thursday,Aksesoris,Camera case / bag,Shopee Mall,Paylater,150000,5,37500,712500
+TR0016,1/2/2025,2025,1,Thursday,Film,Instax Square Film (10s),Shopee Mall,Kartu Kredit,150000,1,0,150000
+TR0016,1/2/2025,2025,1,Thursday,Aksesoris,Instax Photo Album,Shopee Mall,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0014,1/2/2025,2025,1,Thursday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0017,1/2/2025,2025,1,Thursday,Kamera,Instax mini evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0017,1/2/2025,2025,1,Thursday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0018,1/2/2025,2025,1,Thursday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,2,7500,142500
+TR0018,1/2/2025,2025,1,Thursday,Film,Instax Mini Film (10s),Website,E-Wallet (Gopay/OVO),95000,,0,95000
+TR0018,1/3/2025,2025,1,Friday,Film,Instax Mini Film (20s),Website,Kartu Kredit,185000,,0,185000
+TR0019,1/3/2025,2025,1,Friday,Kamera,Instax mini evo,tokopedia official,Kartu Kredit,2900000,1,0,2900000
+TR0019,1/3/2025,2025,1,Friday,Aksesoris,Camera case / bag,Tokopedia Official,Transfer Bank,150000,1,0,150000
+TR0020,1/3/2025,2025,1,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0020,1/3/2025,2025,1,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0020,1/3/2025,2025,1,Friday,Aksesoris,Camera Case / Bag,Surabaya Branch,Paylater,150000,1,7500,142500
+TR0021,1/3/2025,2025,1,Friday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0021,1/3/2025,2025,1,Friday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0022,1/3/2025,2025,1,Friday,Kamera,Instax Mini Evo,website,Paylater,2900000,1,580000,2320000
+TR0022,1/3/2025,2025,1,Friday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0023,1/3/2025,2025,1,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0023,1/3/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0024,1/3/2025,2025,1,Friday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0024,1/3/2025,2025,1,Friday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,3,0,285000
+TR0025,1/3/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Shopee Mall,Paylater,50000,1,0,50000
+TR0025,1/3/2025,2025,1,Friday,Kamera,Instax Wide 300,Shopee Mall,Paylater,1800000,1,0,1800000
+TR0026,1/3/2025,2025,1,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,,0,1100000
+TR0026,1/3/2025,2025,1,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0026,1/3/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0027,1/4/2025,2025,1,Saturday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0027,1/4/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,3,0,285000
+TR0028,1/4/2025,2025,1,Saturday,Film,Instax Mini Film (20s),Website,Transfer Bank,185000,2,0,370000
+TR0028,1/4/2025,2025,1,Saturday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0029,1/4/2025,2025,1,Saturday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0029,1/4/2025,2025,1,Saturday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0029,1/4/2025,2025,1,Saturday,Aksesoris,Camera Case / Bag,Tokopedia Official,Kartu Kredit,150000,2,0,300000
+TR0030,1/4/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0030,1/4/2025,2025,1,Saturday,Film,Instax Mini Film (20s),Jakarta Official Store,Transfer Bank,185000,2,0,370000
+TR0030,1/4/2025,2025,1,Saturday,Aksesoris,Instax Photo Album,Jakarta Official Store,Transfer Bank,75000,3,0,225000
+TR0031,1/4/2025,2025,1,Saturday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0031,1/4/2025,2025,1,Saturday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0031,1/4/2025,2025,1,Saturday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0032,1/4/2025,2025,1,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0032,1/4/2025,2025,1,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0033,1/4/2025,2025,1,Saturday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0033,1/4/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,3,0,285000
+TR0034,1/4/2025,2025,1,Saturday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0034,1/4/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0034,1/4/2025,2025,1,Saturday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0035,1/4/2025,2025,1,Saturday,Kamera,Instax Mini Evo,Shopee Mall,Kartu Kredit,2900000,1,0,2900000
+TR0035,1/4/2025,2025,1,Saturday,Aksesoris,Camera Case / Bag,Shopee Mall,Transfer Bank,150000,,0,150000
+TR0036,1/4/2025,2025,1,Saturday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0036,1/4/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0037,1/5/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0037,1/5/2025,2025,1,Sunday,Film,Instax Mini Film (10s),Shopee Mall,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0038,1/5/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0038,1/5/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0038,1/5/2025,2025,1,Sunday,Aksesoris,Camera Case / Bag,Shopee Mall,Kartu Kredit,150000,2,0,300000
+TR0039,1/5/2025,2025,1,Sunday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0039,1/5/2025,2025,1,Sunday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0039,1/5/2025,2025,1,Sunday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,1,7500,142500
+TR0040,1/5/2025,2025,1,Sunday,Film,Instax Square Film (10s),Tokopedia Official,Paylater,150000,2,30000,270000
+TR0040,1/5/2025,2025,1,Sunday,Kamera,Instax Square SQ1,Tokopedia Official,Kartu Kredit,1900000,1,0,1900000
+TR0041,1/5/2025,2025,1,Sunday,Kamera,Instax Wide 300,Tokopedia Official,Kartu Kredit,1800000,1,180000,1620000
+TR0041,1/5/2025,2025,1,Sunday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,3,7500,142500
+TR0042,1/5/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0042,1/5/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0043,1/5/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0043,1/5/2025,2025,1,Sunday,Aksesoris,Camera Case / Bag,Tokopedia Official,Kartu Kredit,150000,2,0,300000
+TR0044,1/5/2025,2025,1,Sunday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0044,1/5/2025,2025,1,Sunday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0045,1/5/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0045,1/5/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0045,1/5/2025,2025,1,Sunday,Aksesoris,Camera Case / Bag,Tokopedia Official,Kartu Kredit,150000,2,0,300000
+TR0046,1/5/2025,2025,1,Sunday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0046,1/5/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0046,1/5/2025,2025,1,Sunday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0047,1/5/2025,2025,1,Sunday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0047,1/5/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Surabaya Branch,Transfer Bank,185000,2,0,370000
+TR0047,1/5/2025,2025,1,Sunday,Aksesoris,Instax Photo Album,Surabaya Branch,Transfer Bank,75000,3,0,225000
+TR0048,1/6/2025,2025,1,Monday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0048,1/6/2025,2025,1,Monday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0048,1/6/2025,2025,1,Monday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,5,0,250000
+TR0049,1/6/2025,2025,1,Monday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0049,1/6/2025,2025,1,Monday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0049,1/6/2025,2025,1,Monday,Aksesoris,Camera Case / Bag,Surabaya Branch,Paylater,150000,1,7500,142500
+TR0050,1/6/2025,2025,1,Monday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0050,1/6/2025,2025,1,Monday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0051,1/6/2025,2025,1,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,,0,1100000
+TR0051,1/6/2025,2025,1,Monday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0052,1/6/2025,2025,1,Monday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0052,1/6/2025,2025,1,Monday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0053,1/6/2025,2025,1,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0053,1/6/2025,2025,1,Monday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0054,1/6/2025,2025,1,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0054,1/6/2025,2025,1,Monday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0055,1/6/2025,2025,1,Monday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0055,1/6/2025,2025,1,Monday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0056,1/6/2025,2025,1,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0056,1/6/2025,2025,1,Monday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0057,1/6/2025,2025,1,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0057,1/6/2025,2025,1,Monday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0057,1/7/2025,2025,1,Tuesday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0058,1/7/2025,2025,1,Tuesday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0058,1/7/2025,2025,1,Tuesday,Film,Instax Mini Film (20s),Jakarta Official Store,Transfer Bank,185000,2,0,370000
+TR0058,1/7/2025,2025,1,Tuesday,Aksesoris,Instax Photo Album,Jakarta Official Store,Transfer Bank,75000,3,0,225000
+TR0059,1/7/2025,2025,1,Tuesday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0059,1/7/2025,2025,1,Tuesday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0059,1/7/2025,2025,1,Tuesday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,5,0,250000
+TR0060,1/7/2025,2025,1,Tuesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0060,1/7/2025,2025,1,Tuesday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0060,1/7/2025,2025,1,Tuesday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Paylater,150000,1,7500,142500
+TR0061,1/7/2025,2025,1,Tuesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0061,1/7/2025,2025,1,Tuesday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0062,1/7/2025,2025,1,Tuesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0062,1/7/2025,2025,1,Tuesday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0063,1/7/2025,2025,1,Tuesday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0063,1/7/2025,2025,1,Tuesday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0064,1/7/2025,2025,1,Tuesday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0064,1/7/2025,2025,1,Tuesday,Film,Instax Mini Film (20s),Website,Transfer Bank,185000,2,0,370000
+TR0064,1/7/2025,2025,1,Tuesday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,3,0,225000
+TR0065,1/7/2025,2025,1,Tuesday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0065,1/7/2025,2025,1,Tuesday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0065,1/7/2025,2025,1,Tuesday,Aksesoris,Camera Case / Bag,Website,Paylater,150000,1,7500,142500
+TR0066,1/7/2025,2025,1,Tuesday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0066,1/7/2025,2025,1,Tuesday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0066,1/7/2025,2025,1,Tuesday,Aksesoris,Camera Case / Bag,Website,Kartu Kredit,150000,2,0,300000
+TR0067,1/7/2025,2025,1,Tuesday,Kamera,Instax Wide 300,Shopee Mall,Kartu Kredit,1800000,1,180000,1620000
+TR0067,1/7/2025,2025,1,Tuesday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0068,1/8/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0068,1/8/2025,2025,1,Wednesday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0069,1/8/2025,2025,1,Wednesday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0069,1/8/2025,2025,1,Wednesday,Aksesoris,Camera Case / Bag,Shopee Mall,Kartu Kredit,150000,2,0,300000
+TR0070,1/8/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0070,1/8/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0071,1/8/2025,2025,1,Wednesday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0071,1/8/2025,2025,1,Wednesday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0072,1/8/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0072,1/8/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Shopee Mall,Transfer Bank,95000,2,0,190000
+TR0073,1/8/2025,2025,1,Wednesday,Kamera,Instax Wide 300,Shopee Mall,Kartu Kredit,1800000,1,180000,1620000
+TR0073,1/8/2025,2025,1,Wednesday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0074,1/8/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0074,1/8/2025,2025,1,Wednesday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0075,1/8/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0075,1/8/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0076,1/8/2025,2025,1,Wednesday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0076,1/8/2025,2025,1,Wednesday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0077,1/8/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0077,1/8/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0078,1/8/2025,2025,1,Wednesday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0078,1/8/2025,2025,1,Wednesday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0079,1/9/2025,2025,1,Thursday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0079,1/9/2025,2025,1,Thursday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0080,1/9/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0080,1/9/2025,2025,1,Thursday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0080,1/9/2025,2025,1,Thursday,Aksesoris,Camera Case / Bag,Surabaya Branch,Kartu Kredit,150000,2,0,300000
+TR0081,1/9/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0081,1/9/2025,2025,1,Thursday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0081,1/9/2025,2025,1,Thursday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,5,0,250000
+TR0082,1/9/2025,2025,1,Thursday,Kamera,Instax Wide 300,Surabaya Branch,Kartu Kredit,1800000,1,180000,1620000
+TR0082,1/9/2025,2025,1,Thursday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0083,1/9/2025,2025,1,Thursday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0083,1/9/2025,2025,1,Thursday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0084,1/10/2025,2025,1,Friday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0084,1/10/2025,2025,1,Friday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Kartu Kredit,150000,2,0,300000
+TR0085,1/10/2025,2025,1,Friday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0085,1/10/2025,2025,1,Friday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0086,1/10/2025,2025,1,Friday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0086,1/10/2025,2025,1,Friday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0087,1/10/2025,2025,1,Friday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0087,1/10/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0088,1/10/2025,2025,1,Friday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0088,1/10/2025,2025,1,Friday,Aksesoris,Camera Case / Bag,Website,Kartu Kredit,150000,2,0,300000
+TR0089,1/10/2025,2025,1,Friday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0089,1/10/2025,2025,1,Friday,Aksesoris,Camera Case / Bag,Website,Kartu Kredit,150000,2,0,300000
+TR0090,1/10/2025,2025,1,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0090,1/10/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0091,1/10/2025,2025,1,Friday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0091,1/10/2025,2025,1,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0091,1/10/2025,2025,1,Friday,Aksesoris,Camera Case / Bag,Surabaya Branch,Kartu Kredit,150000,2,0,300000
+TR0092,1/10/2025,2025,1,Friday,Kamera,Instax Wide 300,Surabaya Branch,Kartu Kredit,1800000,1,180000,1620000
+TR0092,1/10/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0093,1/10/2025,2025,1,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0093,1/10/2025,2025,1,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0093,1/10/2025,2025,1,Friday,Aksesoris,Camera Case / Bag,Surabaya Branch,Paylater,150000,1,7500,142500
+TR0094,1/10/2025,2025,1,Friday,Aksesoris,Instax Photo Album,Jakarta Official Store,Paylater,75000,2,15000,135000
+TR0094,1/10/2025,2025,1,Friday,Film,Instax Square Film (10s),Jakarta Official Store,Transfer Bank,150000,1,15000,135000
+TR0095,1/10/2025,2025,1,Friday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0095,1/10/2025,2025,1,Friday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0095,1/10/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0096,1/10/2025,2025,1,Friday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0096,1/10/2025,2025,1,Friday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0096,1/11/2025,2025,1,Saturday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,5,0,250000
+TR0097,1/11/2025,2025,1,Saturday,Film,Instax Square Film (10s),Tokopedia Official,Paylater,150000,2,30000,270000
+TR0097,1/11/2025,2025,1,Saturday,Kamera,Instax Square SQ1,Tokopedia Official,Kartu Kredit,1900000,1,0,1900000
+TR0098,1/11/2025,2025,1,Saturday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0098,1/11/2025,2025,1,Saturday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0098,1/11/2025,2025,1,Saturday,Aksesoris,Camera Case / Bag,Shopee Mall,Kartu Kredit,150000,2,0,300000
+TR0099,1/11/2025,2025,1,Saturday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0099,1/11/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,1,19000,76000
+TR0100,1/11/2025,2025,1,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0100,1/11/2025,2025,1,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0101,1/11/2025,2025,1,Saturday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0101,1/11/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0102,1/11/2025,2025,1,Saturday,Kamera,Instax Wide 300,Website,Kartu Kredit,1800000,1,180000,1620000
+TR0102,1/11/2025,2025,1,Saturday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0103,1/11/2025,2025,1,Saturday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0103,1/11/2025,2025,1,Saturday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0104,1/11/2025,2025,1,Saturday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0104,1/11/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0105,1/12/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0105,1/12/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0106,1/12/2025,2025,1,Sunday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0106,1/12/2025,2025,1,Sunday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0107,1/12/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0107,1/12/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0108,1/12/2025,2025,1,Sunday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0108,1/12/2025,2025,1,Sunday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0109,1/12/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0109,1/12/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0109,1/12/2025,2025,1,Sunday,Aksesoris,Camera Case / Bag,Shopee Mall,Kartu Kredit,150000,2,0,300000
+TR0110,1/12/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0110,1/12/2025,2025,1,Sunday,Film,Instax Mini Film (10s),Shopee Mall,Transfer Bank,95000,2,0,190000
+TR0111,1/12/2025,2025,1,Sunday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,5,0,250000
+TR0111,1/12/2025,2025,1,Sunday,Film,Instax Square Film (10s),Shopee Mall,Paylater,150000,2,30000,270000
+TR0111,1/12/2025,2025,1,Sunday,Kamera,Instax Square SQ1,Shopee Mall,Kartu Kredit,1900000,1,0,1900000
+TR0112,1/12/2025,2025,1,Sunday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0112,1/12/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Surabaya Branch,Transfer Bank,185000,2,0,370000
+TR0112,1/12/2025,2025,1,Sunday,Aksesoris,Instax Photo Album,Surabaya Branch,Transfer Bank,75000,3,0,225000
+TR0113,1/12/2025,2025,1,Sunday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0113,1/12/2025,2025,1,Sunday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,1,19000,76000
+TR0114,1/12/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0114,1/12/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0115,1/13/2025,2025,1,Monday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0115,1/13/2025,2025,1,Monday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0116,1/13/2025,2025,1,Monday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0116,1/13/2025,2025,1,Monday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,3,7500,142500
+TR0117,1/13/2025,2025,1,Monday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0117,1/13/2025,2025,1,Monday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,1,19000,76000
+TR0118,1/13/2025,2025,1,Monday,Kamera,Instax Mini Evo,Tokopedia Official,Kartu Kredit,2900000,1,0,2900000
+TR0118,1/13/2025,2025,1,Monday,Film,Instax Mini Film (20s),Tokopedia Official,Kartu Kredit,185000,2,0,370000
+TR0119,1/13/2025,2025,1,Monday,Kamera,Instax Wide 300,Tokopedia Official,Transfer Bank,1800000,1,0,1800000
+TR0119,1/14/2025,2025,1,Tuesday,Aksesoris,Acrylic Frame,Tokopedia Official,Paylater,50000,4,0,200000
+TR0120,1/14/2025,2025,1,Tuesday,Aksesoris,Camera Case / Bag,Surabaya Branch,Transfer Bank,150000,2,0,300000
+TR0120,1/14/2025,2025,1,Tuesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0121,1/14/2025,2025,1,Tuesday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0121,1/14/2025,2025,1,Tuesday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0122,1/14/2025,2025,1,Tuesday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0122,1/14/2025,2025,1,Tuesday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0122,1/14/2025,2025,1,Tuesday,Aksesoris,Camera Case / Bag,Surabaya Branch,Paylater,150000,5,37500,712500
+TR0123,1/14/2025,2025,1,Tuesday,Film,Instax Square Film (10s),Surabaya Branch,Kartu Kredit,150000,1,0,150000
+TR0123,1/14/2025,2025,1,Tuesday,Aksesoris,Instax Photo Album,Surabaya Branch,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0124,1/14/2025,2025,1,Tuesday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0124,1/14/2025,2025,1,Tuesday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0125,1/14/2025,2025,1,Tuesday,Aksesoris,Instax Photo Album,Surabaya Branch,Transfer Bank,75000,2,7500,142500
+TR0125,1/14/2025,2025,1,Tuesday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0125,1/14/2025,2025,1,Tuesday,Film,Instax Mini Film (20s),Surabaya Branch,Kartu Kredit,185000,1,0,185000
+TR0126,1/14/2025,2025,1,Tuesday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0126,1/15/2025,2025,1,Wednesday,Aksesoris,Camera Case / Bag,Surabaya Branch,Transfer Bank,150000,1,0,150000
+TR0127,1/15/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0127,1/15/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0127,1/15/2025,2025,1,Wednesday,Aksesoris,Camera Case / Bag,Surabaya Branch,Paylater,150000,1,7500,142500
+TR0128,1/15/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0128,1/15/2025,2025,1,Wednesday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0129,1/15/2025,2025,1,Wednesday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0129,1/15/2025,2025,1,Wednesday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0130,1/15/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0130,1/15/2025,2025,1,Wednesday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0131,1/15/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0131,1/15/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,3,0,285000
+TR0132,1/15/2025,2025,1,Wednesday,Aksesoris,Acrylic Frame,Website,Paylater,50000,1,0,50000
+TR0132,1/15/2025,2025,1,Wednesday,Kamera,Instax Wide 300,Website,Paylater,1800000,1,0,1800000
+TR0133,1/15/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0133,1/15/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0134,1/15/2025,2025,1,Wednesday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0134,1/15/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0134,1/15/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Shopee Mall,Transfer Bank,95000,3,0,285000
+TR0135,1/16/2025,2025,1,Thursday,Film,Instax Mini Film (20s),Shopee Mall,Transfer Bank,185000,2,0,370000
+TR0135,1/16/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Shopee Mall,Kartu Kredit,2900000,1,0,2900000
+TR0136,1/16/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0136,1/16/2025,2025,1,Thursday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0136,1/16/2025,2025,1,Thursday,Aksesoris,Camera Case / Bag,Shopee Mall,Kartu Kredit,150000,2,0,300000
+TR0137,1/16/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0137,1/16/2025,2025,1,Thursday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0137,1/16/2025,2025,1,Thursday,Aksesoris,Camera Case / Bag,Shopee Mall,Kartu Kredit,150000,2,0,300000
+TR0138,1/16/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0138,1/16/2025,2025,1,Thursday,Film,Instax Mini Film (10s),Shopee Mall,Transfer Bank,95000,2,0,190000
+TR0138,1/16/2025,2025,1,Thursday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,5,0,250000
+TR0139,1/16/2025,2025,1,Thursday,Film,Instax Square Film (10s),Shopee Mall,Paylater,150000,2,30000,270000
+TR0139,1/16/2025,2025,1,Thursday,Kamera,Instax Square SQ1,Shopee Mall,Kartu Kredit,1900000,1,0,1900000
+TR0140,1/17/2025,2025,1,Friday,Film,Instax Mini Film (10s),Shopee Mall,Transfer Bank,95000,2,0,190000
+TR0140,1/17/2025,2025,1,Friday,Film,Instax Mini Film (20s),Shopee Mall,Transfer Bank,185000,2,0,370000
+TR0140,1/17/2025,2025,1,Friday,Aksesoris,Instax Photo Album,Shopee Mall,Transfer Bank,75000,3,0,225000
+TR0141,1/17/2025,2025,1,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0141,1/17/2025,2025,1,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0142,1/17/2025,2025,1,Friday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0142,1/17/2025,2025,1,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0143,1/17/2025,2025,1,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0143,1/17/2025,2025,1,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0144,1/17/2025,2025,1,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0144,1/17/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0145,1/17/2025,2025,1,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0145,1/17/2025,2025,1,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0146,1/17/2025,2025,1,Friday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0146,1/17/2025,2025,1,Friday,Film,Instax Mini Film (20s),Surabaya Branch,Kartu Kredit,185000,2,0,370000
+TR0147,1/17/2025,2025,1,Friday,Kamera,Instax Wide 300,Surabaya Branch,Transfer Bank,1800000,1,0,1800000
+TR0147,1/17/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Paylater,50000,4,0,200000
+TR0148,1/17/2025,2025,1,Friday,Aksesoris,Camera Case / Bag,Surabaya Branch,Transfer Bank,150000,2,0,300000
+TR0148,1/17/2025,2025,1,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0149,1/17/2025,2025,1,Friday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0149,1/17/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Jakarta Official Store,Transfer Bank,50000,1,0,50000
+TR0150,1/17/2025,2025,1,Friday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,0,2900000
+TR0150,1/18/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Jakarta Official Store,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0150,1/18/2025,2025,1,Saturday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Paylater,150000,5,37500,712500
+TR0151,1/18/2025,2025,1,Saturday,Film,Instax Square Film (10s),Jakarta Official Store,Kartu Kredit,150000,1,0,150000
+TR0151,1/18/2025,2025,1,Saturday,Aksesoris,Instax Photo Album,Jakarta Official Store,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0152,1/18/2025,2025,1,Saturday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,0,2900000
+TR0152,1/18/2025,2025,1,Saturday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,,0,185000
+TR0153,1/18/2025,2025,1,Saturday,Aksesoris,Instax Photo Album,Jakarta Official Store,Transfer Bank,75000,2,7500,142500
+TR0153,1/18/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Jakarta Official Store,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0153,1/18/2025,2025,1,Saturday,Film,Instax Mini Film (20s),Jakarta Official Store,Kartu Kredit,185000,1,0,185000
+TR0154,1/18/2025,2025,1,Saturday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0154,1/18/2025,2025,1,Saturday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0155,1/18/2025,2025,1,Saturday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0155,1/18/2025,2025,1,Saturday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0156,1/18/2025,2025,1,Saturday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0156,1/18/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,3,0,285000
+TR0157,1/18/2025,2025,1,Saturday,Kamera,Instax Mini Evo,Tokopedia Official,Kartu Kredit,2900000,1,0,2900000
+TR0157,1/18/2025,2025,1,Saturday,Aksesoris,Acrylic Frame,Tokopedia Official,Transfer Bank,50000,,0,50000
+TR0158,1/18/2025,2025,1,Saturday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,0,2900000
+TR0158,1/18/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Tokopedia Official,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0158,1/18/2025,2025,1,Saturday,Aksesoris,Camera Case / Bag,Tokopedia Official,Paylater,150000,5,37500,712500
+TR0159,1/18/2025,2025,1,Saturday,Film,Instax Square Film (10s),Tokopedia Official,Kartu Kredit,150000,1,0,150000
+TR0159,1/18/2025,2025,1,Saturday,Aksesoris,Instax Photo Album,Tokopedia Official,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0160,1/18/2025,2025,1,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,,0,2900000
+TR0160,1/18/2025,2025,1,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0161,1/18/2025,2025,1,Saturday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,2,7500,142500
+TR0161,1/18/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Website,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0161,1/19/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Website,Kartu Kredit,185000,1,0,185000
+TR0162,1/19/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0162,1/19/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0163,1/19/2025,2025,1,Sunday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0163,1/19/2025,2025,1,Sunday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0164,1/19/2025,2025,1,Sunday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0164,1/19/2025,2025,1,Sunday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,3,0,285000
+TR0165,1/19/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0165,1/19/2025,2025,1,Sunday,Aksesoris,Acrylic Frame,Website,Transfer Bank,50000,1,0,50000
+TR0166,1/19/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0166,1/19/2025,2025,1,Sunday,Film,Instax Mini Film (10s),Shopee Mall,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0166,1/19/2025,2025,1,Sunday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,5,37500,712500
+TR0167,1/19/2025,2025,1,Sunday,Film,Instax Square Film (10s),Shopee Mall,Kartu Kredit,150000,1,0,150000
+TR0167,1/19/2025,2025,1,Sunday,Aksesoris,Instax Photo Album,Shopee Mall,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0168,1/19/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0168,1/19/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0169,1/19/2025,2025,1,Sunday,Aksesoris,Instax Photo Album,Shopee Mall,Transfer Bank,75000,2,7500,142500
+TR0169,1/19/2025,2025,1,Sunday,Film,Instax Mini Film (10s),Shopee Mall,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0169,1/19/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Shopee Mall,Kartu Kredit,185000,1,0,185000
+TR0170,1/19/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0170,1/19/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0171,1/19/2025,2025,1,Sunday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0171,1/19/2025,2025,1,Sunday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0172,1/20/2025,2025,1,Monday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0172,1/20/2025,2025,1,Monday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,3,0,285000
+TR0173,1/20/2025,2025,1,Monday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0173,1/20/2025,2025,1,Monday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0174,1/20/2025,2025,1,Monday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0174,1/20/2025,2025,1,Monday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0174,1/20/2025,2025,1,Monday,Aksesoris,Camera Case / Bag,Surabaya Branch,Paylater,150000,5,37500,712500
+TR0175,1/20/2025,2025,1,Monday,Film,Instax Square Film (10s),Surabaya Branch,Kartu Kredit,150000,1,0,150000
+TR0175,1/20/2025,2025,1,Monday,Aksesoris,Instax Photo Album,Surabaya Branch,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0176,1/20/2025,2025,1,Monday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0176,1/20/2025,2025,1,Monday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0177,1/20/2025,2025,1,Monday,Aksesoris,Instax Photo Album,Surabaya Branch,Transfer Bank,75000,2,7500,142500
+TR0177,1/20/2025,2025,1,Monday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0178,1/20/2025,2025,1,Monday,Film,Instax Mini Film (20s),Tokopedia Official,Kartu Kredit,185000,1,0,185000
+TR0178,1/20/2025,2025,1,Monday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0179,1/20/2025,2025,1,Monday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0179,1/21/2025,2025,1,Tuesday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0179,1/21/2025,2025,1,Tuesday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,3,7500,142500
+TR0180,1/21/2025,2025,1,Tuesday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0180,1/21/2025,2025,1,Tuesday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,3,0,285000
+TR0181,1/21/2025,2025,1,Tuesday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0181,1/21/2025,2025,1,Tuesday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0181,1/21/2025,2025,1,Tuesday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,3,7500,142500
+TR0182,1/21/2025,2025,1,Tuesday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0182,1/21/2025,2025,1,Tuesday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0182,1/21/2025,2025,1,Tuesday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,5,0,250000
+TR0183,1/21/2025,2025,1,Tuesday,Film,Instax Square Film (10s),Website,Paylater,150000,2,30000,270000
+TR0183,1/21/2025,2025,1,Tuesday,Kamera,Instax Square SQ1,Website,Kartu Kredit,1900000,1,0,1900000
+TR0184,1/21/2025,2025,1,Tuesday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0184,1/21/2025,2025,1,Tuesday,Film,Instax Mini Film (20s),Website,Transfer Bank,185000,2,0,370000
+TR0184,1/21/2025,2025,1,Tuesday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,3,0,225000
+TR0185,1/21/2025,2025,1,Tuesday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0185,1/21/2025,2025,1,Tuesday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0186,1/21/2025,2025,1,Tuesday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0186,1/22/2025,2025,1,Wednesday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0187,1/22/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0187,1/22/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0188,1/22/2025,2025,1,Wednesday,Kamera,Instax Wide 300,Jakarta Official Store,Kartu Kredit,1800000,1,180000,1620000
+TR0188,1/22/2025,2025,1,Wednesday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0189,1/22/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0189,1/22/2025,2025,1,Wednesday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0190,1/22/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0190,1/22/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0191,1/22/2025,2025,1,Wednesday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0191,1/22/2025,2025,1,Wednesday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0192,1/22/2025,2025,1,Wednesday,Film,Instax Square Film (10s),Shopee Mall,Kartu Kredit,150000,1,0,150000
+TR0192,1/22/2025,2025,1,Wednesday,Aksesoris,Instax Photo Album,Shopee Mall,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0193,1/22/2025,2025,1,Wednesday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0193,1/22/2025,2025,1,Wednesday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0194,1/22/2025,2025,1,Wednesday,Aksesoris,Instax Photo Album,Shopee Mall,Transfer Bank,75000,2,7500,142500
+TR0194,1/22/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Shopee Mall,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0194,1/22/2025,2025,1,Wednesday,Film,Instax Mini Film (20s),Shopee Mall,Kartu Kredit,185000,1,0,185000
+TR0195,1/22/2025,2025,1,Wednesday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0195,1/22/2025,2025,1,Wednesday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0196,1/22/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0196,1/22/2025,2025,1,Wednesday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0197,1/22/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0197,1/22/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,3,0,285000
+TR0198,1/22/2025,2025,1,Wednesday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0198,1/22/2025,2025,1,Wednesday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0199,1/23/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0199,1/23/2025,2025,1,Thursday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0199,1/23/2025,2025,1,Thursday,Aksesoris,Camera Case / Bag,Surabaya Branch,Paylater,150000,5,37500,712500
+TR0200,1/23/2025,2025,1,Thursday,Film,Instax Square Film (10s),Surabaya Branch,Kartu Kredit,150000,1,0,150000
+TR0200,1/23/2025,2025,1,Thursday,Aksesoris,Instax Photo Album,Surabaya Branch,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0201,1/23/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0201,1/23/2025,2025,1,Thursday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0202,1/23/2025,2025,1,Thursday,Aksesoris,Instax Photo Album,Surabaya Branch,Transfer Bank,75000,2,7500,142500
+TR0202,1/23/2025,2025,1,Thursday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0202,1/23/2025,2025,1,Thursday,Film,Instax Mini Film (20s),Surabaya Branch,Kartu Kredit,185000,1,0,185000
+TR0203,1/23/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0203,1/23/2025,2025,1,Thursday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0204,1/23/2025,2025,1,Thursday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0204,1/24/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0205,1/24/2025,2025,1,Friday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0205,1/24/2025,2025,1,Friday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,3,0,285000
+TR0206,1/24/2025,2025,1,Friday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0206,1/24/2025,2025,1,Friday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0207,1/24/2025,2025,1,Friday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0207,1/24/2025,2025,1,Friday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0208,1/24/2025,2025,1,Friday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0208,1/24/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0209,1/24/2025,2025,1,Friday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0209,1/24/2025,2025,1,Friday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0210,1/24/2025,2025,1,Friday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0210,1/24/2025,2025,1,Friday,Film,Instax Mini Film (20s),Jakarta Official Store,Kartu Kredit,185000,2,0,370000
+TR0211,1/24/2025,2025,1,Friday,Kamera,Instax Wide 300,Jakarta Official Store,Transfer Bank,1800000,1,0,1800000
+TR0211,1/24/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Jakarta Official Store,Paylater,50000,4,0,200000
+TR0212,1/24/2025,2025,1,Friday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Transfer Bank,150000,2,0,300000
+TR0212,1/24/2025,2025,1,Friday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0213,1/24/2025,2025,1,Friday,Kamera,Instax Mini Evo,Tokopedia Official,Kartu Kredit,2900000,1,0,2900000
+TR0213,1/24/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Tokopedia Official,Transfer Bank,50000,1,0,50000
+TR0214,1/24/2025,2025,1,Friday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,0,2900000
+TR0214,1/24/2025,2025,1,Friday,Film,Instax Mini Film (10s),Tokopedia Official,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0214,1/24/2025,2025,1,Friday,Aksesoris,Camera Case / Bag,Tokopedia Official,Paylater,150000,5,37500,712500
+TR0215,1/24/2025,2025,1,Friday,Film,Instax Square Film (10s),Tokopedia Official,Kartu Kredit,150000,1,0,150000
+TR0215,1/24/2025,2025,1,Friday,Aksesoris,Instax Photo Album,Tokopedia Official,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0216,1/24/2025,2025,1,Friday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,0,2900000
+TR0216,1/25/2025,2025,1,Saturday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0217,1/25/2025,2025,1,Saturday,Aksesoris,Instax Photo Album,Jakarta Official Store,Transfer Bank,75000,2,7500,142500
+TR0217,1/25/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Jakarta Official Store,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0217,1/25/2025,2025,1,Saturday,Film,Instax Mini Film (20s),Jakarta Official Store,Kartu Kredit,185000,1,0,185000
+TR0218,1/25/2025,2025,1,Saturday,Kamera,Instax Mini Evo,Tokopedia Official,Kartu Kredit,2900000,1,0,2900000
+TR0218,1/25/2025,2025,1,Saturday,Aksesoris,Camera Case / Bag,Tokopedia Official,Transfer Bank,150000,1,0,150000
+TR0219,1/25/2025,2025,1,Saturday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0219,1/25/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,1,19000,76000
+TR0219,1/25/2025,2025,1,Saturday,Aksesoris,Camera Case / Bag,Tokopedia Official,Paylater,150000,1,7500,142500
+TR0220,1/25/2025,2025,1,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0220,1/25/2025,2025,1,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0220,1/25/2025,2025,1,Saturday,Aksesoris,Camera Case / Bag,Website,Kartu Kredit,150000,2,0,300000
+TR0221,1/25/2025,2025,1,Saturday,Kamera,Instax Wide 300,Website,Kartu Kredit,1800000,1,180000,1620000
+TR0221,1/25/2025,2025,1,Saturday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0222,1/25/2025,2025,1,Saturday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0222,1/25/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0222,1/25/2025,2025,1,Saturday,Aksesoris,Camera Case / Bag,Website,Paylater,150000,1,7500,142500
+TR0223,1/25/2025,2025,1,Saturday,Aksesoris,Instax Photo Album,Website,Paylater,75000,2,15000,135000
+TR0223,1/25/2025,2025,1,Saturday,Film,Instax Square Film (10s),Website,Transfer Bank,150000,1,15000,135000
+TR0224,1/25/2025,2025,1,Saturday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0224,1/25/2025,2025,1,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0225,1/25/2025,2025,1,Saturday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0225,1/25/2025,2025,1,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0225,1/25/2025,2025,1,Saturday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0226,1/25/2025,2025,1,Saturday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,5,0,250000
+TR0226,1/26/2025,2025,1,Sunday,Film,Instax Square Film (10s),Website,Paylater,150000,2,30000,270000
+TR0226,1/26/2025,2025,1,Sunday,Kamera,Instax Square SQ1,Website,Kartu Kredit,1900000,1,0,1900000
+TR0227,1/26/2025,2025,1,Sunday,Film,Instax Mini Film (10s),Shopee Mall,Transfer Bank,95000,2,0,190000
+TR0227,1/26/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Shopee Mall,Transfer Bank,185000,2,0,370000
+TR0227,1/26/2025,2025,1,Sunday,Aksesoris,Instax Photo Album,Shopee Mall,Transfer Bank,75000,3,0,225000
+TR0228,1/26/2025,2025,1,Sunday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0228,1/26/2025,2025,1,Sunday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0229,1/26/2025,2025,1,Sunday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0229,1/26/2025,2025,1,Sunday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0230,1/26/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Kartu Kredit,2900000,1,0,2900000
+TR0230,1/26/2025,2025,1,Sunday,Film,Instax Mini Film (20s),Shopee Mall,Kartu Kredit,185000,2,0,370000
+TR0231,1/26/2025,2025,1,Sunday,Kamera,Instax Wide 300,Shopee Mall,Transfer Bank,1800000,1,0,1800000
+TR0231,1/26/2025,2025,1,Sunday,Aksesoris,Acrylic Frame,Shopee Mall,Paylater,50000,4,0,200000
+TR0232,1/26/2025,2025,1,Sunday,Aksesoris,Camera Case / Bag,Shopee Mall,Transfer Bank,150000,2,0,300000
+TR0232,1/26/2025,2025,1,Sunday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0233,1/26/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Kartu Kredit,2900000,1,0,2900000
+TR0233,1/26/2025,2025,1,Sunday,Aksesoris,Acrylic Frame,Shopee Mall,Transfer Bank,50000,1,0,50000
+TR0234,1/26/2025,2025,1,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0234,1/26/2025,2025,1,Sunday,Film,Instax Mini Film (10s),Shopee Mall,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0234,1/26/2025,2025,1,Sunday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,5,37500,712500
+TR0235,1/26/2025,2025,1,Sunday,Film,Instax Square Film (10s),Shopee Mall,Kartu Kredit,150000,1,0,150000
+TR0235,1/26/2025,2025,1,Sunday,Aksesoris,Instax Photo Album,Shopee Mall,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0236,1/27/2025,2025,1,Monday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,0,2900000
+TR0236,1/27/2025,2025,1,Monday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0237,1/27/2025,2025,1,Monday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,2,7500,142500
+TR0237,1/27/2025,2025,1,Monday,Film,Instax Mini Film (10s),Website,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0237,1/27/2025,2025,1,Monday,Film,Instax Mini Film (20s),Website,Kartu Kredit,185000,1,0,185000
+TR0238,1/27/2025,2025,1,Monday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0238,1/27/2025,2025,1,Monday,Aksesoris,Camera Case / Bag,Website,Transfer Bank,150000,1,0,150000
+TR0239,1/27/2025,2025,1,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0239,1/27/2025,2025,1,Monday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0239,1/27/2025,2025,1,Monday,Aksesoris,Camera Case / Bag,Website,Paylater,150000,1,7500,142500
+TR0240,1/27/2025,2025,1,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0240,1/27/2025,2025,1,Monday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0241,1/27/2025,2025,1,Monday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0241,1/27/2025,2025,1,Monday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0242,1/27/2025,2025,1,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0242,1/27/2025,2025,1,Monday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0243,1/27/2025,2025,1,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0243,1/27/2025,2025,1,Monday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,3,0,285000
+TR0244,1/27/2025,2025,1,Monday,Aksesoris,Acrylic Frame,Jakarta Official Store,Paylater,50000,1,0,50000
+TR0244,1/27/2025,2025,1,Monday,Kamera,Instax Wide 300,Jakarta Official Store,Paylater,1800000,1,0,1800000
+TR0245,1/28/2025,2025,1,Tuesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0245,1/28/2025,2025,1,Tuesday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0246,1/28/2025,2025,1,Tuesday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0246,1/28/2025,2025,1,Tuesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0246,1/28/2025,2025,1,Tuesday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,3,0,285000
+TR0247,1/28/2025,2025,1,Tuesday,Film,Instax Mini Film (20s),Jakarta Official Store,Transfer Bank,185000,2,0,370000
+TR0247,1/28/2025,2025,1,Tuesday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0248,1/28/2025,2025,1,Tuesday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0248,1/28/2025,2025,1,Tuesday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0248,1/28/2025,2025,1,Tuesday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Kartu Kredit,150000,2,0,300000
+TR0249,1/28/2025,2025,1,Tuesday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0249,1/28/2025,2025,1,Tuesday,Film,Instax Mini Film (20s),Jakarta Official Store,Transfer Bank,185000,2,0,370000
+TR0249,1/28/2025,2025,1,Tuesday,Aksesoris,Instax Photo Album,Jakarta Official Store,Transfer Bank,75000,3,0,225000
+TR0250,1/28/2025,2025,1,Tuesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0250,1/28/2025,2025,1,Tuesday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0251,1/28/2025,2025,1,Tuesday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0251,1/29/2025,2025,1,Wednesday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0251,1/29/2025,2025,1,Wednesday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0252,1/29/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0252,1/29/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,3,0,285000
+TR0253,1/29/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0253,1/29/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0253,1/29/2025,2025,1,Wednesday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0254,1/29/2025,2025,1,Wednesday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0254,1/29/2025,2025,1,Wednesday,Aksesoris,Camera Case / Bag,Surabaya Branch,Transfer Bank,150000,1,0,150000
+TR0255,1/29/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0255,1/29/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0256,1/29/2025,2025,1,Wednesday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0256,1/29/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0257,1/29/2025,2025,1,Wednesday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0257,1/29/2025,2025,1,Wednesday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0257,1/29/2025,2025,1,Wednesday,Aksesoris,Camera Case / Bag,Surabaya Branch,Kartu Kredit,150000,2,0,300000
+TR0258,1/29/2025,2025,1,Wednesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0258,1/29/2025,2025,1,Wednesday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0258,1/29/2025,2025,1,Wednesday,Aksesoris,Camera Case / Bag,Surabaya Branch,Paylater,150000,1,7500,142500
+TR0259,1/30/2025,2025,1,Thursday,Film,Instax Square Film (10s),Surabaya Branch,Paylater,150000,2,30000,270000
+TR0259,1/30/2025,2025,1,Thursday,Kamera,Instax Square SQ1,Surabaya Branch,Kartu Kredit,1900000,1,0,1900000
+TR0260,1/30/2025,2025,1,Thursday,Kamera,Instax Wide 300,Surabaya Branch,Kartu Kredit,1800000,1,180000,1620000
+TR0260,1/30/2025,2025,1,Thursday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0261,1/30/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0261,1/30/2025,2025,1,Thursday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0262,1/30/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0262,1/30/2025,2025,1,Thursday,Aksesoris,Camera Case / Bag,Tokopedia Official,Kartu Kredit,150000,2,0,300000
+TR0263,1/30/2025,2025,1,Thursday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0263,1/30/2025,2025,1,Thursday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0264,1/30/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0264,1/30/2025,2025,1,Thursday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0264,1/30/2025,2025,1,Thursday,Aksesoris,Camera Case / Bag,Tokopedia Official,Kartu Kredit,150000,2,0,300000
+TR0265,1/30/2025,2025,1,Thursday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0265,1/30/2025,2025,1,Thursday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0265,1/30/2025,2025,1,Thursday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,3,7500,142500
+TR0266,1/30/2025,2025,1,Thursday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0266,1/30/2025,2025,1,Thursday,Film,Instax Mini Film (20s),Tokopedia Official,Transfer Bank,185000,2,0,370000
+TR0266,1/30/2025,2025,1,Thursday,Aksesoris,Instax Photo Album,Tokopedia Official,Transfer Bank,75000,3,0,225000
+TR0267,1/30/2025,2025,1,Thursday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0267,1/30/2025,2025,1,Thursday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0268,1/30/2025,2025,1,Thursday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,5,0,250000
+TR0268,1/30/2025,2025,1,Thursday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0268,1/31/2025,2025,1,Friday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0269,1/31/2025,2025,1,Friday,Aksesoris,Camera Case / Bag,Website,Paylater,150000,1,7500,142500
+TR0269,1/31/2025,2025,1,Friday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0269,1/31/2025,2025,1,Friday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0270,1/31/2025,2025,1,Friday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0270,1/31/2025,2025,1,Friday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0271,1/31/2025,2025,1,Friday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0271,1/31/2025,2025,1,Friday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0272,1/31/2025,2025,1,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0272,1/31/2025,2025,1,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0273,1/31/2025,2025,1,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0273,1/31/2025,2025,1,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0274,1/31/2025,2025,1,Friday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0274,1/31/2025,2025,1,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0275,1/31/2025,2025,1,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0275,1/31/2025,2025,1,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0276,1/31/2025,2025,1,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0276,1/31/2025,2025,1,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0276,1/31/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0277,1/31/2025,2025,1,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0277,1/31/2025,2025,1,Friday,Film,Instax Mini Film (20s),Surabaya Branch,Transfer Bank,185000,2,0,370000
+TR0277,1/31/2025,2025,1,Friday,Aksesoris,Instax Photo Album,Surabaya Branch,Transfer Bank,75000,3,0,225000
+TR0278,1/31/2025,2025,1,Friday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0278,1/31/2025,2025,1,Friday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0278,1/31/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,5,0,250000
+TR0279,1/31/2025,2025,1,Friday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0279,1/31/2025,2025,1,Friday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0279,1/31/2025,2025,1,Friday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Paylater,150000,1,7500,142500
+TR0280,1/31/2025,2025,1,Friday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0280,1/31/2025,2025,1,Friday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0281,1/31/2025,2025,1,Friday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0281,2/1/2025,2025,2,Saturday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0282,2/1/2025,2025,2,Saturday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0282,2/1/2025,2025,2,Saturday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0283,2/1/2025,2025,2,Saturday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0283,2/1/2025,2025,2,Saturday,Film,Instax Mini Film (20s),Jakarta Official Store,Transfer Bank,185000,2,0,370000
+TR0283,2/1/2025,2025,2,Saturday,Aksesoris,Instax Photo Album,Jakarta Official Store,Transfer Bank,75000,3,0,225000
+TR0284,2/1/2025,2025,2,Saturday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0284,2/1/2025,2025,2,Saturday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0284,2/1/2025,2025,2,Saturday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,1,7500,142500
+TR0285,2/1/2025,2025,2,Saturday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0285,2/1/2025,2025,2,Saturday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0285,2/1/2025,2025,2,Saturday,Aksesoris,Camera Case / Bag,Shopee Mall,Kartu Kredit,150000,2,0,300000
+TR0286,2/1/2025,2025,2,Saturday,Kamera,Instax Wide 300,Shopee Mall,Kartu Kredit,1800000,1,180000,1620000
+TR0286,2/1/2025,2025,2,Saturday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0287,2/1/2025,2025,2,Saturday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0287,2/1/2025,2025,2,Saturday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0288,2/1/2025,2025,2,Saturday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0288,2/1/2025,2025,2,Saturday,Aksesoris,Camera Case / Bag,Shopee Mall,Kartu Kredit,150000,2,0,300000
+TR0289,2/1/2025,2025,2,Saturday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0289,2/1/2025,2025,2,Saturday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0290,2/2/2025,2025,2,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0290,2/2/2025,2025,2,Sunday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0291,2/2/2025,2025,2,Sunday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0291,2/2/2025,2025,2,Sunday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0292,2/2/2025,2025,2,Sunday,Kamera,Instax Wide 300,Surabaya Branch,Kartu Kredit,1800000,1,180000,1620000
+TR0292,2/2/2025,2025,2,Sunday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0293,2/2/2025,2025,2,Sunday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0293,2/2/2025,2025,2,Sunday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0294,2/2/2025,2025,2,Sunday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0294,2/2/2025,2025,2,Sunday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0295,2/2/2025,2025,2,Sunday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0295,2/3/2025,2025,2,Monday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0296,2/3/2025,2025,2,Monday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0296,2/3/2025,2025,2,Monday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0297,2/3/2025,2025,2,Monday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0297,2/3/2025,2025,2,Monday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0298,2/3/2025,2025,2,Monday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0298,2/3/2025,2025,2,Monday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0299,2/3/2025,2025,2,Monday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0299,2/3/2025,2025,2,Monday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0299,2/3/2025,2025,2,Monday,Aksesoris,Camera Case / Bag,Website,Kartu Kredit,150000,2,0,300000
+TR0300,2/3/2025,2025,2,Monday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0300,2/3/2025,2025,2,Monday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0300,2/3/2025,2025,2,Monday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,5,0,250000
+TR0301,2/3/2025,2025,2,Monday,Kamera,Instax Wide 300,Website,Kartu Kredit,1800000,1,180000,1620000
+TR0301,2/4/2025,2025,2,Tuesday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0302,2/4/2025,2025,2,Tuesday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0302,2/4/2025,2025,2,Tuesday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0303,2/4/2025,2025,2,Tuesday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0303,2/4/2025,2025,2,Tuesday,Aksesoris,Camera Case / Bag,Website,Kartu Kredit,150000,2,0,300000
+TR0304,2/4/2025,2025,2,Tuesday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0304,2/4/2025,2025,2,Tuesday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0305,2/4/2025,2025,2,Tuesday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0305,2/4/2025,2025,2,Tuesday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0306,2/4/2025,2025,2,Tuesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0306,2/5/2025,2025,2,Wednesday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0307,2/5/2025,2025,2,Wednesday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0307,2/5/2025,2025,2,Wednesday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Kartu Kredit,150000,2,0,300000
+TR0308,2/5/2025,2025,2,Wednesday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0308,2/5/2025,2025,2,Wednesday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Kartu Kredit,150000,2,0,300000
+TR0309,2/5/2025,2025,2,Wednesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0309,2/5/2025,2025,2,Wednesday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0310,2/6/2025,2025,2,Thursday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0310,2/6/2025,2025,2,Thursday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0310,2/6/2025,2025,2,Thursday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Kartu Kredit,150000,2,0,300000
+TR0311,2/6/2025,2025,2,Thursday,Kamera,Instax Wide 300,Jakarta Official Store,Kartu Kredit,1800000,1,180000,1620000
+TR0311,2/6/2025,2025,2,Thursday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0312,2/6/2025,2025,2,Thursday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0312,2/6/2025,2025,2,Thursday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0312,2/7/2025,2025,2,Friday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Paylater,150000,1,7500,142500
+TR0313,2/7/2025,2025,2,Friday,Aksesoris,Instax Photo Album,Jakarta Official Store,Paylater,75000,2,15000,135000
+TR0313,2/7/2025,2025,2,Friday,Film,Instax Square Film (10s),Tokopedia Official,Transfer Bank,150000,1,15000,135000
+TR0314,2/7/2025,2025,2,Friday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0314,2/7/2025,2025,2,Friday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0315,2/7/2025,2025,2,Friday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,3,7500,142500
+TR0315,2/7/2025,2025,2,Friday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0316,2/7/2025,2025,2,Friday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0316,2/7/2025,2025,2,Friday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,5,0,250000
+TR0317,2/7/2025,2025,2,Friday,Film,Instax Square Film (10s),Tokopedia Official,Paylater,150000,2,30000,270000
+TR0317,2/7/2025,2025,2,Friday,Kamera,Instax Square SQ1,Tokopedia Official,Kartu Kredit,1900000,1,0,1900000
+TR0318,2/8/2025,2025,2,Saturday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0318,2/8/2025,2025,2,Saturday,Film,Instax Mini Film (20s),Tokopedia Official,Transfer Bank,185000,2,0,370000
+TR0318,2/8/2025,2025,2,Saturday,Aksesoris,Instax Photo Album,Tokopedia Official,Transfer Bank,75000,3,0,225000
+TR0319,2/8/2025,2025,2,Saturday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0319,2/8/2025,2025,2,Saturday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,1,19000,76000
+TR0320,2/8/2025,2025,2,Saturday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0320,2/8/2025,2025,2,Saturday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0321,2/9/2025,2025,2,Sunday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0321,2/9/2025,2025,2,Sunday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0322,2/9/2025,2025,2,Sunday,Kamera,Instax Wide 300,Shopee Mall,Kartu Kredit,1800000,1,180000,1620000
+TR0322,2/9/2025,2025,2,Sunday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0323,2/9/2025,2025,2,Sunday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0323,2/9/2025,2025,2,Sunday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0324,2/9/2025,2025,2,Sunday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0324,2/9/2025,2025,2,Sunday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0325,2/9/2025,2025,2,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0325,2/9/2025,2025,2,Sunday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0326,2/9/2025,2025,2,Sunday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0326,2/9/2025,2025,2,Sunday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0327,2/9/2025,2025,2,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0327,2/9/2025,2025,2,Sunday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0328,2/10/2025,2025,2,Monday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0328,2/10/2025,2025,2,Monday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0329,2/10/2025,2025,2,Monday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0329,2/10/2025,2025,2,Monday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0329,2/10/2025,2025,2,Monday,Aksesoris,Camera Case / Bag,Shopee Mall,Kartu Kredit,150000,2,0,300000
+TR0330,2/10/2025,2025,2,Monday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0330,2/10/2025,2025,2,Monday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0330,2/10/2025,2025,2,Monday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,5,0,250000
+TR0331,2/10/2025,2025,2,Monday,Film,Instax Square Film (10s),Website,Paylater,150000,2,30000,270000
+TR0331,2/10/2025,2025,2,Monday,Kamera,Instax Square SQ1,Website,Kartu Kredit,1900000,1,0,1900000
+TR0332,2/11/2025,2025,2,Tuesday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0332,2/11/2025,2025,2,Tuesday,Film,Instax Mini Film (20s),Website,Transfer Bank,185000,2,0,370000
+TR0332,2/11/2025,2025,2,Tuesday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,3,0,225000
+TR0333,2/11/2025,2025,2,Tuesday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0333,2/11/2025,2025,2,Tuesday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0334,2/11/2025,2025,2,Tuesday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0334,2/11/2025,2025,2,Tuesday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0335,2/11/2025,2025,2,Tuesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0335,2/11/2025,2025,2,Tuesday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0336,2/11/2025,2025,2,Tuesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0336,2/11/2025,2025,2,Tuesday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0337,2/12/2025,2025,2,Wednesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0337,2/12/2025,2025,2,Wednesday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0338,2/12/2025,2025,2,Wednesday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0338,2/12/2025,2025,2,Wednesday,Film,Instax Mini Film (20s),Jakarta Official Store,Kartu Kredit,185000,2,0,370000
+TR0339,2/12/2025,2025,2,Wednesday,Kamera,Instax Wide 300,Jakarta Official Store,Transfer Bank,1800000,1,0,1800000
+TR0339,2/12/2025,2025,2,Wednesday,Aksesoris,Acrylic Frame,Jakarta Official Store,Paylater,50000,4,0,200000
+TR0340,2/12/2025,2025,2,Wednesday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Transfer Bank,150000,2,0,300000
+TR0340,2/12/2025,2025,2,Wednesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0341,2/13/2025,2025,2,Thursday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0341,2/13/2025,2025,2,Thursday,Aksesoris,Acrylic Frame,Jakarta Official Store,Transfer Bank,50000,1,0,50000
+TR0342,2/13/2025,2025,2,Thursday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,0,2900000
+TR0342,2/13/2025,2025,2,Thursday,Film,Instax Mini Film (10s),Jakarta Official Store,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0342,2/13/2025,2025,2,Thursday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Paylater,150000,5,37500,712500
+TR0343,2/13/2025,2025,2,Thursday,Film,Instax Square Film (10s),Jakarta Official Store,Kartu Kredit,150000,1,0,150000
+TR0343,2/13/2025,2025,2,Thursday,Aksesoris,Instax Photo Album,Jakarta Official Store,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0344,2/13/2025,2025,2,Thursday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,0,2900000
+TR0344,2/13/2025,2025,2,Thursday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0345,2/13/2025,2025,2,Thursday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,2,7500,142500
+TR0345,2/13/2025,2025,2,Thursday,Film,Instax Mini Film (10s),Website,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0345,2/13/2025,2025,2,Thursday,Film,Instax Mini Film (20s),Website,Kartu Kredit,185000,1,0,185000
+TR0346,2/14/2025,2025,2,Friday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0346,2/14/2025,2025,2,Friday,Aksesoris,Camera Case / Bag,Website,Transfer Bank,150000,1,0,150000
+TR0347,2/14/2025,2025,2,Friday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0347,2/14/2025,2025,2,Friday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0347,2/14/2025,2025,2,Friday,Aksesoris,Camera Case / Bag,Website,Paylater,150000,1,7500,142500
+TR0348,2/14/2025,2025,2,Friday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0348,2/14/2025,2025,2,Friday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0349,2/14/2025,2025,2,Friday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0349,2/14/2025,2025,2,Friday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0350,2/14/2025,2025,2,Friday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0350,2/14/2025,2025,2,Friday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0351,2/14/2025,2025,2,Friday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0351,2/14/2025,2025,2,Friday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,3,0,285000
+TR0352,2/14/2025,2025,2,Friday,Aksesoris,Acrylic Frame,Shopee Mall,Paylater,50000,1,0,50000
+TR0352,2/14/2025,2025,2,Friday,Kamera,Instax Wide 300,Shopee Mall,Paylater,1800000,1,0,1800000
+TR0353,2/14/2025,2025,2,Friday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0353,2/14/2025,2025,2,Friday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0353,2/14/2025,2025,2,Friday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0354,2/14/2025,2025,2,Friday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0354,2/14/2025,2025,2,Friday,Film,Instax Mini Film (10s),Shopee Mall,Transfer Bank,95000,3,0,285000
+TR0355,2/15/2025,2025,2,Saturday,Film,Instax Mini Film (20s),Website,Transfer Bank,185000,2,0,370000
+TR0355,2/15/2025,2025,2,Saturday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0356,2/15/2025,2025,2,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0356,2/15/2025,2025,2,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0356,2/15/2025,2025,2,Saturday,Aksesoris,Camera Case / Bag,Website,Kartu Kredit,150000,2,0,300000
+TR0357,2/15/2025,2025,2,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0357,2/15/2025,2025,2,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0357,2/15/2025,2025,2,Saturday,Aksesoris,Camera Case / Bag,Website,Kartu Kredit,150000,2,0,300000
+TR0358,2/15/2025,2025,2,Saturday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0358,2/16/2025,2025,2,Sunday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0358,2/16/2025,2025,2,Sunday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,5,0,250000
+TR0359,2/16/2025,2025,2,Sunday,Film,Instax Square Film (10s),Tokopedia Official,Paylater,150000,2,30000,270000
+TR0359,2/16/2025,2025,2,Sunday,Kamera,Instax Square SQ1,Tokopedia Official,Kartu Kredit,1900000,1,0,1900000
+TR0360,2/16/2025,2025,2,Sunday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0360,2/16/2025,2025,2,Sunday,Film,Instax Mini Film (20s),Tokopedia Official,Transfer Bank,185000,2,0,370000
+TR0361,2/16/2025,2025,2,Sunday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0361,2/16/2025,2025,2,Sunday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,1,19000,76000
+TR0362,2/16/2025,2025,2,Sunday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0362,2/16/2025,2025,2,Sunday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0363,2/16/2025,2025,2,Sunday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0363,2/16/2025,2025,2,Sunday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0364,2/16/2025,2025,2,Sunday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0364,2/17/2025,2025,2,Monday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0365,2/17/2025,2025,2,Monday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0365,2/17/2025,2025,2,Monday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0366,2/17/2025,2025,2,Monday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0366,2/17/2025,2025,2,Monday,Film,Instax Mini Film (20s),Jakarta Official Store,Kartu Kredit,185000,2,0,370000
+TR0367,2/17/2025,2025,2,Monday,Kamera,Instax Wide 300,Jakarta Official Store,Transfer Bank,1800000,1,0,1800000
+TR0367,2/17/2025,2025,2,Monday,Aksesoris,Acrylic Frame,Jakarta Official Store,Paylater,50000,4,0,200000
+TR0368,2/17/2025,2025,2,Monday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Transfer Bank,150000,2,0,300000
+TR0368,2/17/2025,2025,2,Monday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0369,2/17/2025,2025,2,Monday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0369,2/17/2025,2025,2,Monday,Aksesoris,Acrylic Frame,Jakarta Official Store,Transfer Bank,50000,1,0,50000
+TR0370,2/17/2025,2025,2,Monday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,0,2900000
+TR0370,2/17/2025,2025,2,Monday,Film,Instax Mini Film (10s),Jakarta Official Store,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0370,2/18/2025,2025,2,Tuesday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Paylater,150000,5,37500,712500
+TR0371,2/18/2025,2025,2,Tuesday,Film,Instax Square Film (10s),Shopee Mall,Kartu Kredit,150000,1,0,150000
+TR0371,2/18/2025,2025,2,Tuesday,Aksesoris,Instax Photo Album,Shopee Mall,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0372,2/18/2025,2025,2,Tuesday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0372,2/18/2025,2025,2,Tuesday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0373,2/18/2025,2025,2,Tuesday,Aksesoris,Instax Photo Album,Shopee Mall,Transfer Bank,75000,2,7500,142500
+TR0373,2/18/2025,2025,2,Tuesday,Film,Instax Mini Film (10s),Shopee Mall,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0373,2/18/2025,2025,2,Tuesday,Film,Instax Mini Film (20s),Shopee Mall,Kartu Kredit,185000,1,0,185000
+TR0374,2/19/2025,2025,2,Wednesday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0374,2/19/2025,2025,2,Wednesday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0375,2/19/2025,2025,2,Wednesday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0375,2/19/2025,2025,2,Wednesday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0376,2/19/2025,2025,2,Wednesday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0376,2/19/2025,2025,2,Wednesday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,3,0,285000
+TR0377,2/20/2025,2025,2,Thursday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0377,2/20/2025,2025,2,Thursday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0378,2/20/2025,2025,2,Thursday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0378,2/20/2025,2025,2,Thursday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0378,2/20/2025,2025,2,Thursday,Aksesoris,Camera Case / Bag,Surabaya Branch,Paylater,150000,5,37500,712500
+TR0379,2/21/2025,2025,2,Friday,Film,Instax Square Film (10s),Surabaya Branch,Kartu Kredit,150000,1,0,150000
+TR0379,2/21/2025,2025,2,Friday,Aksesoris,Instax Photo Album,Surabaya Branch,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0380,2/21/2025,2025,2,Friday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0380,2/21/2025,2025,2,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0381,2/21/2025,2025,2,Friday,Aksesoris,Instax Photo Album,Surabaya Branch,Transfer Bank,75000,2,7500,142500
+TR0381,2/21/2025,2025,2,Friday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0381,2/21/2025,2025,2,Friday,Film,Instax Mini Film (20s),Surabaya Branch,Kartu Kredit,185000,1,0,185000
+TR0382,2/21/2025,2025,2,Friday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0382,2/21/2025,2025,2,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0383,2/21/2025,2025,2,Friday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0383,2/21/2025,2025,2,Friday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0384,2/21/2025,2025,2,Friday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0384,2/21/2025,2025,2,Friday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,3,0,285000
+TR0385,2/22/2025,2025,2,Saturday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0385,2/22/2025,2025,2,Saturday,Aksesoris,Acrylic Frame,Website,Transfer Bank,50000,1,0,50000
+TR0386,2/22/2025,2025,2,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,0,2900000
+TR0386,2/22/2025,2025,2,Saturday,Film,Instax Mini Film (10s),Website,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0386,2/22/2025,2025,2,Saturday,Aksesoris,Camera Case / Bag,Website,Paylater,150000,5,37500,712500
+TR0387,2/22/2025,2025,2,Saturday,Film,Instax Square Film (10s),Shopee Mall,Kartu Kredit,150000,1,0,150000
+TR0387,2/22/2025,2025,2,Saturday,Aksesoris,Instax Photo Album,Shopee Mall,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0388,2/22/2025,2025,2,Saturday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0388,2/22/2025,2025,2,Saturday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0389,2/22/2025,2025,2,Saturday,Aksesoris,Instax Photo Album,Shopee Mall,Transfer Bank,75000,2,7500,142500
+TR0389,2/22/2025,2025,2,Saturday,Film,Instax Mini Film (10s),Shopee Mall,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0389,2/22/2025,2025,2,Saturday,Film,Instax Mini Film (20s),Shopee Mall,Kartu Kredit,185000,1,0,185000
+TR0390,2/22/2025,2025,2,Saturday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0390,2/22/2025,2025,2,Saturday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0391,2/22/2025,2025,2,Saturday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0391,2/22/2025,2025,2,Saturday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0392,2/22/2025,2025,2,Saturday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0392,2/22/2025,2025,2,Saturday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,3,0,285000
+TR0393,2/22/2025,2025,2,Saturday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0393,2/22/2025,2025,2,Saturday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0394,2/22/2025,2025,2,Saturday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0394,2/23/2025,2025,2,Sunday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0394,2/23/2025,2025,2,Sunday,Aksesoris,Camera Case / Bag,Surabaya Branch,Paylater,150000,5,37500,712500
+TR0395,2/23/2025,2025,2,Sunday,Film,Instax Square Film (10s),Surabaya Branch,Kartu Kredit,150000,1,0,150000
+TR0395,2/23/2025,2025,2,Sunday,Aksesoris,Instax Photo Album,Surabaya Branch,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0396,2/23/2025,2025,2,Sunday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0396,2/23/2025,2025,2,Sunday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0397,2/23/2025,2025,2,Sunday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,2,7500,142500
+TR0397,2/23/2025,2025,2,Sunday,Film,Instax Mini Film (10s),Website,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0397,2/23/2025,2025,2,Sunday,Film,Instax Mini Film (20s),Website,Kartu Kredit,185000,1,0,185000
+TR0398,2/24/2025,2025,2,Monday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0398,2/24/2025,2025,2,Monday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0399,2/24/2025,2025,2,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0399,2/24/2025,2025,2,Monday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0400,2/24/2025,2025,2,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0400,2/24/2025,2025,2,Monday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,3,0,285000
+TR0401,2/24/2025,2025,2,Monday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0401,2/24/2025,2025,2,Monday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0401,2/24/2025,2025,2,Monday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0402,2/24/2025,2025,2,Monday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0402,2/24/2025,2025,2,Monday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0402,2/24/2025,2025,2,Monday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,5,0,250000
+TR0403,2/25/2025,2025,2,Tuesday,Film,Instax Square Film (10s),Surabaya Branch,Paylater,150000,2,30000,270000
+TR0403,2/25/2025,2025,2,Tuesday,Kamera,Instax Square SQ1,Surabaya Branch,Kartu Kredit,1900000,1,0,1900000
+TR0404,2/25/2025,2025,2,Tuesday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0404,2/25/2025,2025,2,Tuesday,Aksesoris,Camera Case / Bag,Tokopedia Official,Kartu Kredit,150000,2,0,300000
+TR0404,2/25/2025,2025,2,Tuesday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,1,19000,76000
+TR0405,2/25/2025,2025,2,Tuesday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0405,2/25/2025,2025,2,Tuesday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,1,19000,76000
+TR0406,2/26/2025,2025,2,Wednesday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0406,2/26/2025,2025,2,Wednesday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0407,2/26/2025,2025,2,Wednesday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0407,2/26/2025,2025,2,Wednesday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0408,2/26/2025,2025,2,Wednesday,Kamera,Instax Wide 300,Shopee Mall,Kartu Kredit,1800000,1,180000,1620000
+TR0408,2/26/2025,2025,2,Wednesday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0409,2/27/2025,2025,2,Thursday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0409,2/27/2025,2025,2,Thursday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0410,2/27/2025,2025,2,Thursday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0410,2/27/2025,2025,2,Thursday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0411,2/27/2025,2025,2,Thursday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0411,2/27/2025,2025,2,Thursday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0412,2/27/2025,2025,2,Thursday,Film,Instax Square Film (10s),Shopee Mall,Kartu Kredit,150000,1,0,150000
+TR0412,2/27/2025,2025,2,Thursday,Aksesoris,Instax Photo Album,Shopee Mall,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0413,2/27/2025,2025,2,Thursday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0413,2/28/2025,2025,2,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0414,2/28/2025,2025,2,Friday,Aksesoris,Instax Photo Album,Surabaya Branch,Transfer Bank,75000,2,7500,142500
+TR0414,2/28/2025,2025,2,Friday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0414,2/28/2025,2025,2,Friday,Film,Instax Mini Film (20s),Surabaya Branch,Kartu Kredit,185000,1,0,185000
+TR0415,2/28/2025,2025,2,Friday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0415,2/28/2025,2025,2,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0416,2/28/2025,2025,2,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0416,2/28/2025,2025,2,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0417,2/28/2025,2025,2,Friday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0417,2/28/2025,2025,2,Friday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,3,0,285000
+TR0418,2/28/2025,2025,2,Friday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0418,2/28/2025,2025,2,Friday,Aksesoris,Acrylic Frame,Jakarta Official Store,Transfer Bank,50000,1,0,50000
+TR0419,2/28/2025,2025,2,Friday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,0,2900000
+TR0419,2/28/2025,2025,2,Friday,Film,Instax Mini Film (10s),Jakarta Official Store,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0419,2/28/2025,2025,2,Friday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Paylater,150000,5,37500,712500
+TR0420,2/28/2025,2025,2,Friday,Film,Instax Square Film (10s),Jakarta Official Store,Kartu Kredit,150000,1,0,150000
+TR0420,2/28/2025,2025,2,Friday,Aksesoris,Instax Photo Album,Jakarta Official Store,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0421,3/1/2025,2025,3,Saturday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,0,2900000
+TR0421,3/1/2025,2025,3,Saturday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0422,3/1/2025,2025,3,Saturday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,2,7500,142500
+TR0422,3/1/2025,2025,3,Saturday,Film,Instax Mini Film (10s),Website,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0422,3/1/2025,2025,3,Saturday,Film,Instax Mini Film (20s),Website,Kartu Kredit,185000,1,0,185000
+TR0423,3/1/2025,2025,3,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0423,3/1/2025,2025,3,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0424,3/1/2025,2025,3,Saturday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0424,3/1/2025,2025,3,Saturday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0425,3/1/2025,2025,3,Saturday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0425,3/1/2025,2025,3,Saturday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,3,0,285000
+TR0426,3/1/2025,2025,3,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0426,3/1/2025,2025,3,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0427,3/1/2025,2025,3,Saturday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0427,3/1/2025,2025,3,Saturday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0428,3/1/2025,2025,3,Saturday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0428,3/1/2025,2025,3,Saturday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0429,3/1/2025,2025,3,Saturday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0429,3/2/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0430,3/2/2025,2025,3,Sunday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0430,3/2/2025,2025,3,Sunday,Film,Instax Mini Film (20s),Jakarta Official Store,Kartu Kredit,185000,2,0,370000
+TR0431,3/2/2025,2025,3,Sunday,Kamera,Instax Wide 300,Jakarta Official Store,Transfer Bank,1800000,1,0,1800000
+TR0431,3/2/2025,2025,3,Sunday,Aksesoris,Acrylic Frame,Jakarta Official Store,Paylater,50000,4,0,200000
+TR0432,3/2/2025,2025,3,Sunday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Transfer Bank,150000,2,0,300000
+TR0432,3/2/2025,2025,3,Sunday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0433,3/2/2025,2025,3,Sunday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0433,3/2/2025,2025,3,Sunday,Aksesoris,Acrylic Frame,Jakarta Official Store,Transfer Bank,50000,1,0,50000
+TR0434,3/2/2025,2025,3,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0434,3/2/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Shopee Mall,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0434,3/2/2025,2025,3,Sunday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,5,37500,712500
+TR0435,3/2/2025,2025,3,Sunday,Film,Instax Square Film (10s),Shopee Mall,Kartu Kredit,150000,1,0,150000
+TR0435,3/2/2025,2025,3,Sunday,Aksesoris,Instax Photo Album,Shopee Mall,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0436,3/2/2025,2025,3,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0436,3/2/2025,2025,3,Sunday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0437,3/2/2025,2025,3,Sunday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,2,7500,142500
+TR0437,3/2/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Website,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0437,3/3/2025,2025,3,Monday,Film,Instax Mini Film (20s),Website,Kartu Kredit,185000,1,0,185000
+TR0438,3/3/2025,2025,3,Monday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0438,3/3/2025,2025,3,Monday,Aksesoris,Camera Case / Bag,Website,Transfer Bank,150000,1,0,150000
+TR0439,3/3/2025,2025,3,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0439,3/3/2025,2025,3,Monday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0439,3/3/2025,2025,3,Monday,Aksesoris,Camera Case / Bag,Website,Paylater,150000,1,7500,142500
+TR0440,3/3/2025,2025,3,Monday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0440,3/3/2025,2025,3,Monday,Film,Instax Mini Film (20s),Jakarta Official Store,Transfer Bank,185000,2,0,370000
+TR0440,3/4/2025,2025,3,Tuesday,Aksesoris,Instax Photo Album,Jakarta Official Store,Transfer Bank,75000,3,0,225000
+TR0441,3/4/2025,2025,3,Tuesday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0441,3/4/2025,2025,3,Tuesday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,3,7500,142500
+TR0442,3/4/2025,2025,3,Tuesday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0442,3/4/2025,2025,3,Tuesday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,1,19000,76000
+TR0443,3/4/2025,2025,3,Tuesday,Kamera,Instax Mini Evo,Tokopedia Official,Kartu Kredit,2900000,1,0,2900000
+TR0443,3/4/2025,2025,3,Tuesday,Film,Instax Mini Film (20s),Tokopedia Official,Kartu Kredit,185000,2,0,370000
+TR0444,3/4/2025,2025,3,Tuesday,Kamera,Instax Wide 300,Tokopedia Official,Transfer Bank,1800000,1,0,1800000
+TR0444,3/4/2025,2025,3,Tuesday,Aksesoris,Acrylic Frame,Tokopedia Official,Paylater,50000,4,0,200000
+TR0445,3/5/2025,2025,3,Wednesday,Aksesoris,Camera Case / Bag,Surabaya Branch,Transfer Bank,150000,2,0,300000
+TR0445,3/5/2025,2025,3,Wednesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0446,3/5/2025,2025,3,Wednesday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0446,3/5/2025,2025,3,Wednesday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0447,3/5/2025,2025,3,Wednesday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,0,2900000
+TR0447,3/5/2025,2025,3,Wednesday,Film,Instax Mini Film (10s),Jakarta Official Store,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0447,3/5/2025,2025,3,Wednesday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Paylater,150000,5,37500,712500
+TR0448,3/5/2025,2025,3,Wednesday,Film,Instax Square Film (10s),Jakarta Official Store,Kartu Kredit,150000,1,0,150000
+TR0448,3/5/2025,2025,3,Wednesday,Aksesoris,Instax Photo Album,Jakarta Official Store,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0449,3/5/2025,2025,3,Wednesday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,0,2900000
+TR0449,3/6/2025,2025,3,Thursday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0450,3/6/2025,2025,3,Thursday,Aksesoris,Instax Photo Album,Jakarta Official Store,Transfer Bank,75000,2,7500,142500
+TR0450,3/6/2025,2025,3,Thursday,Film,Instax Mini Film (10s),Jakarta Official Store,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0450,3/6/2025,2025,3,Thursday,Film,Instax Mini Film (20s),Jakarta Official Store,Kartu Kredit,185000,1,0,185000
+TR0451,3/6/2025,2025,3,Thursday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0451,3/7/2025,2025,3,Friday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Transfer Bank,150000,1,0,150000
+TR0452,3/7/2025,2025,3,Friday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0452,3/7/2025,2025,3,Friday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0452,3/7/2025,2025,3,Friday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Paylater,150000,1,7500,142500
+TR0453,3/7/2025,2025,3,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0453,3/7/2025,2025,3,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0454,3/7/2025,2025,3,Friday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0454,3/7/2025,2025,3,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0455,3/7/2025,2025,3,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0455,3/7/2025,2025,3,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0456,3/7/2025,2025,3,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0456,3/7/2025,2025,3,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,3,0,285000
+TR0456,3/7/2025,2025,3,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Paylater,50000,1,0,50000
+TR0457,3/7/2025,2025,3,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0457,3/7/2025,2025,3,Friday,Kamera,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,3,0,285000
+TR0457,3/7/2025,2025,3,Friday,Film,Acrylic Frame,Surabaya Branch,Paylater,50000,1,0,50000
+TR0458,3/7/2025,2025,3,Friday,Aksesoris,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0458,3/7/2025,2025,3,Friday,Kamera,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,3,0,285000
+TR0458,3/7/2025,2025,3,Friday,Film,Acrylic Frame,Surabaya Branch,Paylater,50000,1,0,50000
+TR0459,3/7/2025,2025,3,Friday,Film,Instax Mini Film (20s),Website,Transfer Bank,185000,2,0,370000
+TR0459,3/7/2025,2025,3,Friday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0460,3/8/2025,2025,3,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0460,3/8/2025,2025,3,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0460,3/8/2025,2025,3,Saturday,Aksesoris,Camera Case / Bag,Website,Kartu Kredit,150000,2,0,300000
+TR0461,3/8/2025,2025,3,Saturday,Aksesoris,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0461,3/8/2025,2025,3,Saturday,Kamera,Instax Mini Film (10s),Website,Kartu Kredit,95000,3,0,285000
+TR0461,3/8/2025,2025,3,Saturday,Film,Acrylic Frame,Website,Paylater,50000,1,0,50000
+TR0462,3/8/2025,2025,3,Saturday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0462,3/8/2025,2025,3,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0462,3/9/2025,2025,3,Sunday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0463,3/9/2025,2025,3,Sunday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0463,3/9/2025,2025,3,Sunday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0464,3/9/2025,2025,3,Sunday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0464,3/9/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Shopee Mall,Transfer Bank,95000,3,0,285000
+TR0465,3/9/2025,2025,3,Sunday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0465,3/9/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0465,3/9/2025,2025,3,Sunday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0466,3/9/2025,2025,3,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Kartu Kredit,2900000,1,0,2900000
+TR0466,3/9/2025,2025,3,Sunday,Aksesoris,Camera Case / Bag,Shopee Mall,Transfer Bank,150000,1,0,150000
+TR0467,3/9/2025,2025,3,Sunday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0467,3/9/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0468,3/9/2025,2025,3,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0468,3/10/2025,2025,3,Monday,Film,Instax Mini Film (10s),Shopee Mall,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0469,3/10/2025,2025,3,Monday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0469,3/10/2025,2025,3,Monday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0469,3/10/2025,2025,3,Monday,Aksesoris,Camera Case / Bag,Shopee Mall,Kartu Kredit,150000,2,0,300000
+TR0470,3/10/2025,2025,3,Monday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0470,3/10/2025,2025,3,Monday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0470,3/11/2025,2025,3,Tuesday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,1,7500,142500
+TR0471,3/11/2025,2025,3,Tuesday,Film,Instax Square Film (10s),Tokopedia Official,Paylater,150000,2,30000,270000
+TR0471,3/11/2025,2025,3,Tuesday,Kamera,Instax Square SQ1,Tokopedia Official,Kartu Kredit,1900000,1,0,1900000
+TR0472,3/11/2025,2025,3,Tuesday,Kamera,Instax Wide 300,Tokopedia Official,Kartu Kredit,1800000,1,180000,1620000
+TR0472,3/11/2025,2025,3,Tuesday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,3,7500,142500
+TR0473,3/11/2025,2025,3,Tuesday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0473,3/11/2025,2025,3,Tuesday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0474,3/11/2025,2025,3,Tuesday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0474,3/11/2025,2025,3,Tuesday,Aksesoris,Camera Case / Bag,Tokopedia Official,Kartu Kredit,150000,2,0,300000
+TR0475,3/12/2025,2025,3,Wednesday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0475,3/12/2025,2025,3,Wednesday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0476,3/12/2025,2025,3,Wednesday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0476,3/12/2025,2025,3,Wednesday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0476,3/12/2025,2025,3,Wednesday,Aksesoris,Camera Case / Bag,Tokopedia Official,Kartu Kredit,150000,2,0,300000
+TR0477,3/12/2025,2025,3,Wednesday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0477,3/12/2025,2025,3,Wednesday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0477,3/12/2025,2025,3,Wednesday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,3,7500,142500
+TR0478,3/12/2025,2025,3,Wednesday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0478,3/12/2025,2025,3,Wednesday,Film,Instax Mini Film (20s),Website,Transfer Bank,185000,2,0,370000
+TR0478,3/13/2025,2025,3,Thursday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,3,0,225000
+TR0479,3/13/2025,2025,3,Thursday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0479,3/13/2025,2025,3,Thursday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0479,3/13/2025,2025,3,Thursday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,5,0,250000
+TR0480,3/13/2025,2025,3,Thursday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0480,3/13/2025,2025,3,Thursday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0480,3/13/2025,2025,3,Thursday,Aksesoris,Camera Case / Bag,Website,Paylater,150000,1,7500,142500
+TR0481,3/14/2025,2025,3,Friday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0481,3/14/2025,2025,3,Friday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0482,3/14/2025,2025,3,Friday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0482,3/14/2025,2025,3,Friday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0483,3/14/2025,2025,3,Friday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0483,3/14/2025,2025,3,Friday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0484,3/14/2025,2025,3,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0484,3/14/2025,2025,3,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0485,3/14/2025,2025,3,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0485,3/14/2025,2025,3,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0486,3/14/2025,2025,3,Friday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0486,3/15/2025,2025,3,Saturday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0487,3/15/2025,2025,3,Saturday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0487,3/15/2025,2025,3,Saturday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0488,3/15/2025,2025,3,Saturday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0488,3/15/2025,2025,3,Saturday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0488,3/15/2025,2025,3,Saturday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0489,3/15/2025,2025,3,Saturday,Kamera,Instax Wide 300,Surabaya Branch,Transfer Bank,1800000,1,0,1800000
+TR0489,3/15/2025,2025,3,Saturday,Aksesoris,Acrylic Frame,Surabaya Branch,Paylater,50000,4,0,200000
+TR0490,3/15/2025,2025,3,Saturday,Aksesoris,Camera Case / Bag,Surabaya Branch,Transfer Bank,150000,2,0,300000
+TR0490,3/15/2025,2025,3,Saturday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0491,3/15/2025,2025,3,Saturday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0491,3/15/2025,2025,3,Saturday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0492,3/16/2025,2025,3,Sunday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0492,3/16/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0492,3/16/2025,2025,3,Sunday,Aksesoris,Camera Case / Bag,Surabaya Branch,Paylater,150000,5,37500,712500
+TR0493,3/16/2025,2025,3,Sunday,Film,Instax Square Film (10s),Surabaya Branch,Kartu Kredit,150000,1,0,150000
+TR0493,3/16/2025,2025,3,Sunday,Aksesoris,Instax Photo Album,Surabaya Branch,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0494,3/16/2025,2025,3,Sunday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,0,2900000
+TR0494,3/16/2025,2025,3,Sunday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0495,3/16/2025,2025,3,Sunday,Aksesoris,Instax Photo Album,Jakarta Official Store,Transfer Bank,75000,2,7500,142500
+TR0495,3/16/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Jakarta Official Store,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0495,3/16/2025,2025,3,Sunday,Film,Instax Mini Film (20s),Jakarta Official Store,Kartu Kredit,185000,1,0,185000
+TR0496,3/16/2025,2025,3,Sunday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0496,3/16/2025,2025,3,Sunday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Transfer Bank,150000,1,0,150000
+TR0497,3/16/2025,2025,3,Sunday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0497,3/16/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0497,3/16/2025,2025,3,Sunday,Aksesoris,Camera Case / Bag,Website,Paylater,150000,1,7500,142500
+TR0498,3/16/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0498,3/16/2025,2025,3,Sunday,Film,Instax Mini Film (20s),Website,Transfer Bank,185000,2,0,370000
+TR0498,3/16/2025,2025,3,Sunday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,3,0,225000
+TR0499,3/17/2025,2025,3,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0499,3/17/2025,2025,3,Monday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0500,3/17/2025,2025,3,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0500,3/17/2025,2025,3,Monday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0501,3/17/2025,2025,3,Monday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0501,3/17/2025,2025,3,Monday,Film,Instax Mini Film (20s),Website,Kartu Kredit,185000,2,0,370000
+TR0502,3/17/2025,2025,3,Monday,Kamera,Instax Wide 300,Website,Transfer Bank,1800000,1,0,1800000
+TR0502,3/17/2025,2025,3,Monday,Aksesoris,Acrylic Frame,Website,Paylater,50000,4,0,200000
+TR0503,3/17/2025,2025,3,Monday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Transfer Bank,150000,2,0,300000
+TR0503,3/18/2025,2025,3,Tuesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0504,3/18/2025,2025,3,Tuesday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0504,3/18/2025,2025,3,Tuesday,Aksesoris,Acrylic Frame,Jakarta Official Store,Transfer Bank,50000,1,0,50000
+TR0505,3/18/2025,2025,3,Tuesday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,0,2900000
+TR0505,3/18/2025,2025,3,Tuesday,Film,Instax Mini Film (10s),Jakarta Official Store,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0505,3/18/2025,2025,3,Tuesday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Paylater,150000,5,37500,712500
+TR0506,3/18/2025,2025,3,Tuesday,Film,Instax Square Film (10s),Jakarta Official Store,Kartu Kredit,150000,1,0,150000
+TR0506,3/18/2025,2025,3,Tuesday,Aksesoris,Instax Photo Album,Jakarta Official Store,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0507,3/18/2025,2025,3,Tuesday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,0,2900000
+TR0507,3/19/2025,2025,3,Wednesday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0508,3/19/2025,2025,3,Wednesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0508,3/19/2025,2025,3,Wednesday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0508,3/19/2025,2025,3,Wednesday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0509,3/19/2025,2025,3,Wednesday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0509,3/19/2025,2025,3,Wednesday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Transfer Bank,150000,1,0,150000
+TR0510,3/19/2025,2025,3,Wednesday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0510,3/19/2025,2025,3,Wednesday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,1,19000,76000
+TR0510,3/20/2025,2025,3,Thursday,Aksesoris,Camera Case / Bag,Tokopedia Official,Paylater,150000,1,7500,142500
+TR0511,3/20/2025,2025,3,Thursday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0511,3/20/2025,2025,3,Thursday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0512,3/20/2025,2025,3,Thursday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0512,3/20/2025,2025,3,Thursday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0513,3/20/2025,2025,3,Thursday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0513,3/20/2025,2025,3,Thursday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,3,7500,142500
+TR0514,3/20/2025,2025,3,Thursday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0514,3/20/2025,2025,3,Thursday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,3,0,285000
+TR0515,3/20/2025,2025,3,Thursday,Aksesoris,Acrylic Frame,Tokopedia Official,Paylater,50000,1,0,50000
+TR0515,3/20/2025,2025,3,Thursday,Kamera,Instax Wide 300,Tokopedia Official,Paylater,1800000,1,0,1800000
+TR0516,3/21/2025,2025,3,Friday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0516,3/21/2025,2025,3,Friday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0516,3/21/2025,2025,3,Friday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0517,3/21/2025,2025,3,Friday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0517,3/21/2025,2025,3,Friday,Film,Instax Mini Film (10s),Shopee Mall,Transfer Bank,95000,3,0,285000
+TR0518,3/21/2025,2025,3,Friday,Film,Instax Mini Film (20s),Shopee Mall,Transfer Bank,185000,2,0,370000
+TR0518,3/21/2025,2025,3,Friday,Kamera,Instax Mini Evo,Shopee Mall,Kartu Kredit,2900000,1,0,2900000
+TR0519,3/21/2025,2025,3,Friday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0519,3/21/2025,2025,3,Friday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0519,3/21/2025,2025,3,Friday,Aksesoris,Camera Case / Bag,Shopee Mall,Kartu Kredit,150000,2,0,300000
+TR0520,3/21/2025,2025,3,Friday,Film,Instax Mini Film (10s),Shopee Mall,Transfer Bank,95000,2,0,190000
+TR0520,3/21/2025,2025,3,Friday,Film,Instax Mini Film (20s),Shopee Mall,Transfer Bank,185000,2,0,370000
+TR0520,3/21/2025,2025,3,Friday,Aksesoris,Instax Photo Album,Shopee Mall,Transfer Bank,75000,3,0,225000
+TR0521,3/21/2025,2025,3,Friday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0521,3/21/2025,2025,3,Friday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0521,3/21/2025,2025,3,Friday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0522,3/21/2025,2025,3,Friday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0522,3/21/2025,2025,3,Friday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0523,3/21/2025,2025,3,Friday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0523,3/21/2025,2025,3,Friday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,3,0,285000
+TR0524,3/21/2025,2025,3,Friday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0524,3/21/2025,2025,3,Friday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0524,3/21/2025,2025,3,Friday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0525,3/22/2025,2025,3,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0525,3/22/2025,2025,3,Saturday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0525,3/22/2025,2025,3,Saturday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,5,0,250000
+TR0526,3/22/2025,2025,3,Saturday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0526,3/22/2025,2025,3,Saturday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0526,3/22/2025,2025,3,Saturday,Aksesoris,Camera Case / Bag,Website,Paylater,150000,1,7500,142500
+TR0527,3/22/2025,2025,3,Saturday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0527,3/22/2025,2025,3,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0528,3/22/2025,2025,3,Saturday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0528,3/23/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0529,3/23/2025,2025,3,Sunday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0529,3/23/2025,2025,3,Sunday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0530,3/23/2025,2025,3,Sunday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0530,3/23/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0531,3/23/2025,2025,3,Sunday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0531,3/23/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0532,3/23/2025,2025,3,Sunday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0532,3/23/2025,2025,3,Sunday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0533,3/23/2025,2025,3,Sunday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0533,3/23/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0534,3/23/2025,2025,3,Sunday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0534,3/23/2025,2025,3,Sunday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0534,3/23/2025,2025,3,Sunday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0535,3/23/2025,2025,3,Sunday,Kamera,Instax Wide 300,Tokopedia Official,Transfer Bank,1800000,1,0,1800000
+TR0535,3/23/2025,2025,3,Sunday,Aksesoris,Acrylic Frame,Tokopedia Official,Paylater,50000,4,0,200000
+TR0536,3/23/2025,2025,3,Sunday,Aksesoris,Camera Case / Bag,Tokopedia Official,Transfer Bank,150000,2,0,300000
+TR0536,3/23/2025,2025,3,Sunday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0537,3/23/2025,2025,3,Sunday,Kamera,Instax Mini Evo,Tokopedia Official,Kartu Kredit,2900000,1,0,2900000
+TR0537,3/23/2025,2025,3,Sunday,Aksesoris,Acrylic Frame,Tokopedia Official,Transfer Bank,50000,1,0,50000
+TR0538,3/23/2025,2025,3,Sunday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,0,2900000
+TR0538,3/23/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Tokopedia Official,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0538,3/24/2025,2025,3,Monday,Aksesoris,Camera Case / Bag,Tokopedia Official,Paylater,150000,5,37500,712500
+TR0539,3/24/2025,2025,3,Monday,Film,Instax Square Film (10s),Tokopedia Official,Kartu Kredit,150000,1,0,150000
+TR0539,3/24/2025,2025,3,Monday,Aksesoris,Instax Photo Album,Tokopedia Official,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0540,3/24/2025,2025,3,Monday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,0,2900000
+TR0540,3/24/2025,2025,3,Monday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0541,3/24/2025,2025,3,Monday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,2,7500,142500
+TR0541,3/24/2025,2025,3,Monday,Film,Instax Mini Film (10s),Website,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0541,3/24/2025,2025,3,Monday,Film,Instax Mini Film (20s),Website,Kartu Kredit,185000,1,0,185000
+TR0542,3/24/2025,2025,3,Monday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0542,3/25/2025,2025,3,Tuesday,Aksesoris,Camera Case / Bag,Website,Transfer Bank,150000,1,0,150000
+TR0543,3/25/2025,2025,3,Tuesday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0543,3/25/2025,2025,3,Tuesday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0543,3/26/2025,2025,3,Wednesday,Aksesoris,Camera Case / Bag,Website,Paylater,150000,1,7500,142500
+TR0544,3/26/2025,2025,3,Wednesday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0544,3/26/2025,2025,3,Wednesday,Film,Instax Mini Film (20s),Website,Transfer Bank,185000,2,0,370000
+TR0544,3/26/2025,2025,3,Wednesday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,3,0,225000
+TR0545,3/26/2025,2025,3,Wednesday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0545,3/26/2025,2025,3,Wednesday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0546,3/26/2025,2025,3,Wednesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0546,3/26/2025,2025,3,Wednesday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0547,3/26/2025,2025,3,Wednesday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0547,3/26/2025,2025,3,Wednesday,Film,Instax Mini Film (20s),Surabaya Branch,Kartu Kredit,185000,2,0,370000
+TR0548,3/26/2025,2025,3,Wednesday,Kamera,Instax Wide 300,Surabaya Branch,Transfer Bank,1800000,1,0,1800000
+TR0548,3/27/2025,2025,3,Thursday,Aksesoris,Acrylic Frame,Surabaya Branch,Paylater,50000,4,0,200000
+TR0549,3/27/2025,2025,3,Thursday,Aksesoris,Camera Case / Bag,Surabaya Branch,Transfer Bank,150000,2,0,300000
+TR0549,3/27/2025,2025,3,Thursday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0550,3/27/2025,2025,3,Thursday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0550,3/27/2025,2025,3,Thursday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0551,3/27/2025,2025,3,Thursday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0551,3/27/2025,2025,3,Thursday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0551,3/27/2025,2025,3,Thursday,Aksesoris,Camera Case / Bag,Surabaya Branch,Paylater,150000,5,37500,712500
+TR0552,3/28/2025,2025,3,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0552,3/28/2025,2025,3,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0552,3/28/2025,2025,3,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0553,3/28/2025,2025,3,Friday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0553,3/28/2025,2025,3,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0554,3/28/2025,2025,3,Friday,Aksesoris,Instax Photo Album,Surabaya Branch,Transfer Bank,75000,2,7500,142500
+TR0554,3/28/2025,2025,3,Friday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0554,3/28/2025,2025,3,Friday,Film,Instax Mini Film (20s),Surabaya Branch,Kartu Kredit,185000,1,0,185000
+TR0555,3/28/2025,2025,3,Friday,Kamera,Instax Mini Evo,Shopee Mall,Kartu Kredit,2900000,1,0,2900000
+TR0555,3/28/2025,2025,3,Friday,Aksesoris,Camera Case / Bag,Shopee Mall,Transfer Bank,150000,1,0,150000
+TR0556,3/28/2025,2025,3,Friday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0556,3/28/2025,2025,3,Friday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0556,3/28/2025,2025,3,Friday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,1,7500,142500
+TR0557,3/28/2025,2025,3,Friday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0557,3/28/2025,2025,3,Friday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0558,3/28/2025,2025,3,Friday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0558,3/28/2025,2025,3,Friday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0559,3/28/2025,2025,3,Friday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0559,3/28/2025,2025,3,Friday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0560,3/28/2025,2025,3,Friday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0560,3/28/2025,2025,3,Friday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,3,0,285000
+TR0561,3/29/2025,2025,3,Saturday,Aksesoris,Acrylic Frame,Shopee Mall,Paylater,50000,1,0,50000
+TR0561,3/29/2025,2025,3,Saturday,Kamera,Instax Wide 300,Shopee Mall,Paylater,1800000,1,0,1800000
+TR0562,3/29/2025,2025,3,Saturday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0562,3/29/2025,2025,3,Saturday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0562,3/29/2025,2025,3,Saturday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0563,3/29/2025,2025,3,Saturday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0563,3/29/2025,2025,3,Saturday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,3,0,285000
+TR0564,3/29/2025,2025,3,Saturday,Film,Instax Mini Film (20s),Jakarta Official Store,Transfer Bank,185000,2,0,370000
+TR0564,3/29/2025,2025,3,Saturday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0565,3/29/2025,2025,3,Saturday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0565,3/29/2025,2025,3,Saturday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0565,3/29/2025,2025,3,Saturday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Kartu Kredit,150000,2,0,300000
+TR0566,3/29/2025,2025,3,Saturday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0566,3/29/2025,2025,3,Saturday,Film,Instax Mini Film (20s),Jakarta Official Store,Transfer Bank,185000,2,0,370000
+TR0566,3/29/2025,2025,3,Saturday,Aksesoris,Instax Photo Album,Jakarta Official Store,Transfer Bank,75000,3,0,225000
+TR0567,3/29/2025,2025,3,Saturday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0567,3/30/2025,2025,3,Sunday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0567,3/30/2025,2025,3,Sunday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0568,3/30/2025,2025,3,Sunday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0568,3/30/2025,2025,3,Sunday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0569,3/30/2025,2025,3,Sunday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0569,3/30/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,3,0,285000
+TR0570,3/30/2025,2025,3,Sunday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0570,3/30/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0570,3/30/2025,2025,3,Sunday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,3,7500,142500
+TR0571,3/30/2025,2025,3,Sunday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0571,3/30/2025,2025,3,Sunday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,1,19000,76000
+TR0571,3/30/2025,2025,3,Sunday,Aksesoris,Camera Case / Bag,Tokopedia Official,Paylater,150000,1,7500,142500
+TR0572,3/30/2025,2025,3,Sunday,Aksesoris,Instax Photo Album,Tokopedia Official,Paylater,75000,2,15000,135000
+TR0572,3/31/2025,2025,3,Monday,Film,Instax Square Film (10s),Tokopedia Official,Transfer Bank,150000,1,15000,135000
+TR0573,3/31/2025,2025,3,Monday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0573,3/31/2025,2025,3,Monday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0573,3/31/2025,2025,3,Monday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0574,3/31/2025,2025,3,Monday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0574,3/31/2025,2025,3,Monday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0574,3/31/2025,2025,3,Monday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,5,0,250000
+TR0575,3/31/2025,2025,3,Monday,Film,Instax Square Film (10s),Tokopedia Official,Paylater,150000,2,30000,270000
+TR0575,3/31/2025,2025,3,Monday,Kamera,Instax Square SQ1,Tokopedia Official,Kartu Kredit,1900000,1,0,1900000
+TR0576,3/31/2025,2025,3,Monday,Kamera,Instax Mini Evo,Tokopedia Official,Kartu Kredit,2900000,1,0,2900000
+TR0576,3/31/2025,2025,3,Monday,Aksesoris,Acrylic Frame,Tokopedia Official,Transfer Bank,50000,1,0,50000
+TR0577,4/1/2025,2025,4,Tuesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0577,4/1/2025,2025,4,Tuesday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0578,4/1/2025,2025,4,Tuesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0578,4/1/2025,2025,4,Tuesday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0579,4/1/2025,2025,4,Tuesday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0579,4/1/2025,2025,4,Tuesday,Film,Instax Mini Film (20s),Surabaya Branch,Kartu Kredit,185000,2,0,370000
+TR0580,4/1/2025,2025,4,Tuesday,Kamera,Instax Wide 300,Jakarta Official Store,Transfer Bank,1800000,1,0,1800000
+TR0580,4/1/2025,2025,4,Tuesday,Aksesoris,Acrylic Frame,Jakarta Official Store,Paylater,50000,4,0,200000
+TR0581,4/1/2025,2025,4,Tuesday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Transfer Bank,150000,2,0,300000
+TR0581,4/1/2025,2025,4,Tuesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0582,4/1/2025,2025,4,Tuesday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0582,4/2/2025,2025,4,Wednesday,Aksesoris,Acrylic Frame,Jakarta Official Store,Transfer Bank,50000,1,0,50000
+TR0583,4/2/2025,2025,4,Wednesday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,0,2900000
+TR0583,4/2/2025,2025,4,Wednesday,Film,Instax Mini Film (10s),Jakarta Official Store,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0583,4/2/2025,2025,4,Wednesday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Paylater,150000,5,37500,712500
+TR0584,4/2/2025,2025,4,Wednesday,Film,Instax Square Film (10s),Shopee Mall,Kartu Kredit,150000,1,0,150000
+TR0584,4/2/2025,2025,4,Wednesday,Aksesoris,Instax Photo Album,Shopee Mall,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0585,4/2/2025,2025,4,Wednesday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0585,4/2/2025,2025,4,Wednesday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0586,4/2/2025,2025,4,Wednesday,Aksesoris,Instax Photo Album,Shopee Mall,Transfer Bank,75000,2,7500,142500
+TR0586,4/2/2025,2025,4,Wednesday,Film,Instax Mini Film (10s),Shopee Mall,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0586,4/2/2025,2025,4,Wednesday,Film,Instax Mini Film (20s),Shopee Mall,Kartu Kredit,185000,1,0,185000
+TR0587,4/2/2025,2025,4,Wednesday,Kamera,Instax Mini Evo,Shopee Mall,Kartu Kredit,2900000,1,0,2900000
+TR0587,4/3/2025,2025,4,Thursday,Aksesoris,Camera Case / Bag,Shopee Mall,Transfer Bank,150000,1,0,150000
+TR0588,4/3/2025,2025,4,Thursday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0588,4/3/2025,2025,4,Thursday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0588,4/3/2025,2025,4,Thursday,Aksesoris,Camera Case / Bag,Surabaya Branch,Paylater,150000,1,7500,142500
+TR0589,4/3/2025,2025,4,Thursday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0589,4/3/2025,2025,4,Thursday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0590,4/3/2025,2025,4,Thursday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0590,4/3/2025,2025,4,Thursday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0591,4/3/2025,2025,4,Thursday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0591,4/3/2025,2025,4,Thursday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0592,4/3/2025,2025,4,Thursday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0592,4/3/2025,2025,4,Thursday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,3,0,285000
+TR0593,4/4/2025,2025,4,Friday,Aksesoris,Acrylic Frame,Shopee Mall,Paylater,50000,1,0,50000
+TR0593,4/4/2025,2025,4,Friday,Kamera,Instax Wide 300,Shopee Mall,Paylater,1800000,1,0,1800000
+TR0594,4/4/2025,2025,4,Friday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0594,4/4/2025,2025,4,Friday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0595,4/4/2025,2025,4,Friday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0595,4/4/2025,2025,4,Friday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0595,4/4/2025,2025,4,Friday,Film,Instax Mini Film (10s),Shopee Mall,Transfer Bank,95000,3,0,285000
+TR0596,4/4/2025,2025,4,Friday,Film,Instax Mini Film (20s),Website,Transfer Bank,185000,2,0,370000
+TR0596,4/4/2025,2025,4,Friday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0597,4/4/2025,2025,4,Friday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0597,4/4/2025,2025,4,Friday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0597,4/4/2025,2025,4,Friday,Aksesoris,Camera Case / Bag,Website,Kartu Kredit,150000,2,0,300000
+TR0598,4/4/2025,2025,4,Friday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0598,4/4/2025,2025,4,Friday,Film,Instax Mini Film (20s),Website,Transfer Bank,185000,2,0,370000
+TR0598,4/4/2025,2025,4,Friday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,3,0,225000
+TR0599,4/4/2025,2025,4,Friday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0599,4/4/2025,2025,4,Friday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0599,4/5/2025,2025,4,Saturday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0600,4/5/2025,2025,4,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0600,4/5/2025,2025,4,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0601,4/5/2025,2025,4,Saturday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0601,4/5/2025,2025,4,Saturday,Film,Instax Mini Film (10s),Shopee Mall,Transfer Bank,95000,3,0,285000
+TR0602,4/5/2025,2025,4,Saturday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0602,4/5/2025,2025,4,Saturday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0602,4/5/2025,2025,4,Saturday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0603,4/5/2025,2025,4,Saturday,Kamera,Instax Mini Evo,Shopee Mall,Kartu Kredit,2900000,1,0,2900000
+TR0603,4/5/2025,2025,4,Saturday,Aksesoris,Camera Case / Bag,Shopee Mall,Transfer Bank,150000,1,0,150000
+TR0604,4/5/2025,2025,4,Saturday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0604,4/5/2025,2025,4,Saturday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0605,4/5/2025,2025,4,Saturday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0605,4/5/2025,2025,4,Saturday,Film,Instax Mini Film (10s),Shopee Mall,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0606,4/5/2025,2025,4,Saturday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,580000,2320000
+TR0606,4/6/2025,2025,4,Sunday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0606,4/6/2025,2025,4,Sunday,Aksesoris,Camera Case / Bag,Shopee Mall,Kartu Kredit,150000,2,0,300000
+TR0607,4/6/2025,2025,4,Sunday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0607,4/6/2025,2025,4,Sunday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0607,4/6/2025,2025,4,Sunday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,1,7500,142500
+TR0608,4/6/2025,2025,4,Sunday,Film,Instax Square Film (10s),Tokopedia Official,Paylater,150000,2,30000,270000
+TR0608,4/6/2025,2025,4,Sunday,Kamera,Instax Square SQ1,Tokopedia Official,Kartu Kredit,1900000,1,0,1900000
+TR0609,4/6/2025,2025,4,Sunday,Kamera,Instax Wide 300,Tokopedia Official,Kartu Kredit,1800000,1,180000,1620000
+TR0609,4/6/2025,2025,4,Sunday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,3,7500,142500
+TR0610,4/6/2025,2025,4,Sunday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0610,4/6/2025,2025,4,Sunday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0611,4/6/2025,2025,4,Sunday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0611,4/6/2025,2025,4,Sunday,Aksesoris,Camera Case / Bag,Tokopedia Official,Kartu Kredit,150000,2,0,300000
+TR0612,4/6/2025,2025,4,Sunday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0612,4/6/2025,2025,4,Sunday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0613,4/6/2025,2025,4,Sunday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0613,4/6/2025,2025,4,Sunday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0613,4/7/2025,2025,4,Monday,Aksesoris,Camera Case / Bag,Surabaya Branch,Kartu Kredit,150000,2,0,300000
+TR0614,4/7/2025,2025,4,Monday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0614,4/7/2025,2025,4,Monday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0614,4/7/2025,2025,4,Monday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0615,4/7/2025,2025,4,Monday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0615,4/7/2025,2025,4,Monday,Film,Instax Mini Film (20s),Tokopedia Official,Transfer Bank,185000,2,0,370000
+TR0616,4/8/2025,2025,4,Tuesday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0616,4/8/2025,2025,4,Tuesday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0616,4/8/2025,2025,4,Tuesday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,5,0,250000
+TR0617,4/8/2025,2025,4,Tuesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0617,4/8/2025,2025,4,Tuesday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0617,4/8/2025,2025,4,Tuesday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Paylater,150000,1,7500,142500
+TR0618,4/8/2025,2025,4,Tuesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0618,4/8/2025,2025,4,Tuesday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0619,4/8/2025,2025,4,Tuesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0619,4/9/2025,2025,4,Wednesday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0620,4/9/2025,2025,4,Wednesday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0620,4/9/2025,2025,4,Wednesday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0621,4/9/2025,2025,4,Wednesday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0621,4/9/2025,2025,4,Wednesday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,2,0,190000
+TR0622,4/9/2025,2025,4,Wednesday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0622,4/9/2025,2025,4,Wednesday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0623,4/9/2025,2025,4,Wednesday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0623,4/9/2025,2025,4,Wednesday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0624,4/9/2025,2025,4,Wednesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0624,4/10/2025,2025,4,Thursday,Film,Instax Mini Film (10s),Surabaya Branch,Transfer Bank,95000,2,0,190000
+TR0625,4/10/2025,2025,4,Thursday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0625,4/10/2025,2025,4,Thursday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0625,4/10/2025,2025,4,Thursday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0626,4/10/2025,2025,4,Thursday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0626,4/10/2025,2025,4,Thursday,Film,Instax Mini Film (20s),Tokopedia Official,Transfer Bank,185000,2,0,370000
+TR0626,4/11/2025,2025,4,Friday,Aksesoris,Instax Photo Album,Tokopedia Official,Transfer Bank,75000,3,0,225000
+TR0627,4/11/2025,2025,4,Friday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0627,4/11/2025,2025,4,Friday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0627,4/11/2025,2025,4,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,5,0,250000
+TR0628,4/11/2025,2025,4,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0628,4/11/2025,2025,4,Friday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0628,4/11/2025,2025,4,Friday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,1,7500,142500
+TR0629,4/11/2025,2025,4,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0629,4/11/2025,2025,4,Friday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0630,4/11/2025,2025,4,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0630,4/11/2025,2025,4,Friday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0631,4/11/2025,2025,4,Friday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0631,4/11/2025,2025,4,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0632,4/11/2025,2025,4,Friday,Kamera,Instax Mini Evo,Tokopedia Official,Kartu Kredit,2900000,1,0,2900000
+TR0632,4/11/2025,2025,4,Friday,Aksesoris,Camera Case / Bag,Tokopedia Official,Transfer Bank,150000,1,0,150000
+TR0633,4/11/2025,2025,4,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0633,4/11/2025,2025,4,Friday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0633,4/11/2025,2025,4,Friday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,1,7500,142500
+TR0634,4/11/2025,2025,4,Friday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0634,4/11/2025,2025,4,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0634,4/12/2025,2025,4,Saturday,Aksesoris,Camera Case / Bag,Surabaya Branch,Kartu Kredit,150000,2,0,300000
+TR0635,4/12/2025,2025,4,Saturday,Kamera,Instax Wide 300,Shopee Mall,Kartu Kredit,1800000,1,180000,1620000
+TR0635,4/12/2025,2025,4,Saturday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0636,4/12/2025,2025,4,Saturday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0636,4/12/2025,2025,4,Saturday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0637,4/12/2025,2025,4,Saturday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0637,4/12/2025,2025,4,Saturday,Film,Instax Mini Film (20s),Jakarta Official Store,Kartu Kredit,185000,2,0,370000
+TR0638,4/12/2025,2025,4,Saturday,Kamera,Instax Wide 300,Jakarta Official Store,Transfer Bank,1800000,1,0,1800000
+TR0638,4/12/2025,2025,4,Saturday,Aksesoris,Acrylic Frame,Tokopedia Official,Paylater,50000,4,0,200000
+TR0639,4/12/2025,2025,4,Saturday,Aksesoris,Camera Case / Bag,Surabaya Branch,Transfer Bank,150000,2,0,300000
+TR0639,4/12/2025,2025,4,Saturday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0640,4/12/2025,2025,4,Saturday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0640,4/12/2025,2025,4,Saturday,Aksesoris,Acrylic Frame,Jakarta Official Store,Transfer Bank,50000,1,0,50000
+TR0641,4/12/2025,2025,4,Saturday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0641,4/13/2025,2025,4,Sunday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0641,4/13/2025,2025,4,Sunday,Aksesoris,Camera Case / Bag,Website,Paylater,150000,5,37500,712500
+TR0642,4/13/2025,2025,4,Sunday,Film,Instax Square Film (10s),Shopee Mall,Kartu Kredit,150000,1,0,150000
+TR0642,4/13/2025,2025,4,Sunday,Aksesoris,Instax Photo Album,Jakarta Official Store,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0643,4/13/2025,2025,4,Sunday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0643,4/13/2025,2025,4,Sunday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0644,4/13/2025,2025,4,Sunday,Aksesoris,Instax Photo Album,Website,Transfer Bank,75000,2,7500,142500
+TR0644,4/13/2025,2025,4,Sunday,Film,Instax Mini Film (10s),Website,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0644,4/13/2025,2025,4,Sunday,Film,Instax Mini Film (20s),Surabaya Branch,Kartu Kredit,185000,1,0,185000
+TR0645,4/13/2025,2025,4,Sunday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0645,4/13/2025,2025,4,Sunday,Aksesoris,Camera Case / Bag,Shopee Mall,Transfer Bank,150000,1,0,150000
+TR0646,4/13/2025,2025,4,Sunday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0646,4/13/2025,2025,4,Sunday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0646,4/13/2025,2025,4,Sunday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,1,7500,142500
+TR0647,4/13/2025,2025,4,Sunday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0647,4/14/2025,2025,4,Monday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0648,4/14/2025,2025,4,Monday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0648,4/14/2025,2025,4,Monday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0649,4/14/2025,2025,4,Monday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0649,4/14/2025,2025,4,Monday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0650,4/14/2025,2025,4,Monday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0650,4/14/2025,2025,4,Monday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,3,0,285000
+TR0650,4/14/2025,2025,4,Monday,Aksesoris,Acrylic Frame,Shopee Mall,Paylater,50000,1,0,50000
+TR0651,4/14/2025,2025,4,Monday,Aksesoris,Camera Case / Bag,Shopee Mall,Transfer Bank,150000,1,0,150000
+TR0651,4/14/2025,2025,4,Monday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0651,4/14/2025,2025,4,Monday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0652,4/14/2025,2025,4,Monday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0652,4/15/2025,2025,4,Tuesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0652,4/15/2025,2025,4,Tuesday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,3,0,285000
+TR0653,4/15/2025,2025,4,Tuesday,Film,Instax Mini Film (20s),Website,Transfer Bank,185000,2,0,370000
+TR0653,4/15/2025,2025,4,Tuesday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0654,4/16/2025,2025,4,Wednesday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0654,4/16/2025,2025,4,Wednesday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0654,4/16/2025,2025,4,Wednesday,Aksesoris,Camera Case / Bag,Surabaya Branch,Kartu Kredit,150000,2,0,300000
+TR0655,4/16/2025,2025,4,Wednesday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0655,4/16/2025,2025,4,Wednesday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,3,0,285000
+TR0655,4/16/2025,2025,4,Wednesday,Aksesoris,Acrylic Frame,Tokopedia Official,Paylater,50000,1,0,50000
+TR0656,4/16/2025,2025,4,Wednesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0656,4/16/2025,2025,4,Wednesday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0656,4/16/2025,2025,4,Wednesday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0657,4/17/2025,2025,4,Thursday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0657,4/17/2025,2025,4,Thursday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0657,4/17/2025,2025,4,Thursday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0658,4/17/2025,2025,4,Thursday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0658,4/17/2025,2025,4,Thursday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0659,4/17/2025,2025,4,Thursday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0659,4/18/2025,2025,4,Friday,Film,Instax Mini Film (10s),Website,Transfer Bank,95000,3,0,285000
+TR0660,4/18/2025,2025,4,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0660,4/18/2025,2025,4,Friday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0660,4/18/2025,2025,4,Friday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0661,4/18/2025,2025,4,Friday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0661,4/18/2025,2025,4,Friday,Aksesoris,Camera Case / Bag,Shopee Mall,Transfer Bank,150000,1,0,150000
+TR0662,4/18/2025,2025,4,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0662,4/18/2025,2025,4,Friday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0663,4/18/2025,2025,4,Friday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0663,4/18/2025,2025,4,Friday,Film,Instax Mini Film (10s),Surabaya Branch,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0664,4/18/2025,2025,4,Friday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0664,4/18/2025,2025,4,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0664,4/18/2025,2025,4,Friday,Aksesoris,Camera Case / Bag,Surabaya Branch,Kartu Kredit,150000,2,0,300000
+TR0665,4/18/2025,2025,4,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0665,4/18/2025,2025,4,Friday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0665,4/18/2025,2025,4,Friday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,1,7500,142500
+TR0666,4/18/2025,2025,4,Friday,Film,Instax Square Film (10s),Tokopedia Official,Paylater,150000,2,30000,270000
+TR0666,4/18/2025,2025,4,Friday,Kamera,Instax Square SQ1,Tokopedia Official,Kartu Kredit,1900000,1,0,1900000
+TR0667,4/18/2025,2025,4,Friday,Kamera,Instax Wide 300,Shopee Mall,Kartu Kredit,1800000,1,180000,1620000
+TR0667,4/19/2025,2025,4,Saturday,Aksesoris,Acrylic Frame,Website,Kartu Kredit,50000,3,7500,142500
+TR0668,4/19/2025,2025,4,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0668,4/19/2025,2025,4,Saturday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0669,4/19/2025,2025,4,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0669,4/19/2025,2025,4,Saturday,Aksesoris,Camera Case / Bag,Website,Kartu Kredit,150000,2,0,300000
+TR0670,4/19/2025,2025,4,Saturday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0670,4/19/2025,2025,4,Saturday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0671,4/19/2025,2025,4,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0671,4/19/2025,2025,4,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0671,4/19/2025,2025,4,Saturday,Aksesoris,Camera Case / Bag,Website,Kartu Kredit,150000,2,0,300000
+TR0672,4/19/2025,2025,4,Saturday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0672,4/19/2025,2025,4,Saturday,Film,Instax Mini Film (20s),Jakarta Official Store,Kartu Kredit,185000,2,0,370000
+TR0673,4/19/2025,2025,4,Saturday,Kamera,Instax Wide 300,Jakarta Official Store,Transfer Bank,1800000,1,0,1800000
+TR0673,4/19/2025,2025,4,Saturday,Aksesoris,Acrylic Frame,Tokopedia Official,Paylater,50000,4,0,200000
+TR0674,4/19/2025,2025,4,Saturday,Aksesoris,Camera Case / Bag,Surabaya Branch,Transfer Bank,150000,2,0,300000
+TR0674,4/19/2025,2025,4,Saturday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0675,4/19/2025,2025,4,Saturday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0675,4/20/2025,2025,4,Sunday,Aksesoris,Acrylic Frame,Jakarta Official Store,Transfer Bank,50000,1,0,50000
+TR0676,4/20/2025,2025,4,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0676,4/20/2025,2025,4,Sunday,Film,Instax Mini Film (10s),Shopee Mall,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0676,4/20/2025,2025,4,Sunday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,5,37500,712500
+TR0677,4/20/2025,2025,4,Sunday,Film,Instax Square Film (10s),Shopee Mall,Kartu Kredit,150000,1,0,150000
+TR0677,4/20/2025,2025,4,Sunday,Aksesoris,Instax Photo Album,Shopee Mall,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0678,4/20/2025,2025,4,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0678,4/20/2025,2025,4,Sunday,Film,Instax Mini Film (20s),Shopee Mall,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0679,4/20/2025,2025,4,Sunday,Aksesoris,Instax Photo Album,Shopee Mall,Transfer Bank,75000,2,7500,142500
+TR0679,4/20/2025,2025,4,Sunday,Film,Instax Mini Film (10s),Shopee Mall,E-Wallet (Gopay/OVO),95000,1,0,95000
+TR0679,4/20/2025,2025,4,Sunday,Film,Instax Mini Film (20s),Shopee Mall,Kartu Kredit,185000,1,0,185000
+TR0680,4/20/2025,2025,4,Sunday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0680,4/20/2025,2025,4,Sunday,Aksesoris,Camera Case / Bag,Website,Transfer Bank,150000,1,0,150000
+TR0681,4/21/2025,2025,4,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0681,4/21/2025,2025,4,Monday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0681,4/21/2025,2025,4,Monday,Aksesoris,Camera Case / Bag,Website,Paylater,150000,1,7500,142500
+TR0682,4/21/2025,2025,4,Monday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0682,4/21/2025,2025,4,Monday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0683,4/21/2025,2025,4,Monday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0683,4/21/2025,2025,4,Monday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0684,4/21/2025,2025,4,Monday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0684,4/22/2025,2025,4,Tuesday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0685,4/22/2025,2025,4,Tuesday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0685,4/22/2025,2025,4,Tuesday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,3,0,285000
+TR0686,4/22/2025,2025,4,Tuesday,Aksesoris,Acrylic Frame,Shopee Mall,Paylater,50000,1,0,50000
+TR0686,4/22/2025,2025,4,Tuesday,Kamera,Instax Wide 300,Shopee Mall,Paylater,1800000,1,0,1800000
+TR0687,4/22/2025,2025,4,Tuesday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0687,4/22/2025,2025,4,Tuesday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0687,4/22/2025,2025,4,Tuesday,Aksesoris,Acrylic Frame,Shopee Mall,Kartu Kredit,50000,3,7500,142500
+TR0688,4/23/2025,2025,4,Wednesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0688,4/23/2025,2025,4,Wednesday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,3,0,285000
+TR0689,4/23/2025,2025,4,Wednesday,Film,Instax Mini Film (20s),Jakarta Official Store,Transfer Bank,185000,2,0,370000
+TR0689,4/23/2025,2025,4,Wednesday,Kamera,Instax Mini Evo,Jakarta Official Store,Kartu Kredit,2900000,1,0,2900000
+TR0690,4/23/2025,2025,4,Wednesday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0690,4/23/2025,2025,4,Wednesday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0690,4/23/2025,2025,4,Wednesday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Kartu Kredit,150000,2,0,300000
+TR0691,4/23/2025,2025,4,Wednesday,Kamera,Instax Mini Evo,Tokopedia Official,Paylater,2900000,1,580000,2320000
+TR0691,4/24/2025,2025,4,Thursday,Aksesoris,Camera Case / Bag,Tokopedia Official,Kartu Kredit,150000,2,0,300000
+TR0692,4/24/2025,2025,4,Thursday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0692,4/24/2025,2025,4,Thursday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0692,4/24/2025,2025,4,Thursday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0693,4/24/2025,2025,4,Thursday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0693,4/24/2025,2025,4,Thursday,Aksesoris,Camera Case / Bag,Website,Transfer Bank,150000,1,0,150000
+TR0694,4/24/2025,2025,4,Thursday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0694,4/25/2025,2025,4,Friday,Film,Instax Mini Film (10s),Website,Kartu Kredit,95000,1,19000,76000
+TR0694,4/25/2025,2025,4,Friday,Aksesoris,Camera Case / Bag,Website,Paylater,150000,1,7500,142500
+TR0695,4/25/2025,2025,4,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0695,4/25/2025,2025,4,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0696,4/25/2025,2025,4,Friday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0696,4/25/2025,2025,4,Friday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0697,4/25/2025,2025,4,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0697,4/25/2025,2025,4,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,3,0,285000
+TR0697,4/25/2025,2025,4,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0698,4/25/2025,2025,4,Friday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0698,4/25/2025,2025,4,Friday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,3,0,285000
+TR0699,4/25/2025,2025,4,Friday,Aksesoris,Acrylic Frame,Tokopedia Official,Paylater,50000,1,0,50000
+TR0699,4/25/2025,2025,4,Friday,Kamera,Instax Wide 300,Tokopedia Official,Paylater,1800000,1,0,1800000
+TR0700,4/25/2025,2025,4,Friday,Kamera,Instax Mini Evo,Tokopedia Official,Kartu Kredit,2900000,1,0,2900000
+TR0700,4/25/2025,2025,4,Friday,Aksesoris,Camera Case / Bag,Tokopedia Official,Transfer Bank,150000,1,0,150000
+TR0701,4/25/2025,2025,4,Friday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0701,4/25/2025,2025,4,Friday,Film,Instax Mini Film (10s),Tokopedia Official,Kartu Kredit,95000,1,19000,76000
+TR0701,4/25/2025,2025,4,Friday,Aksesoris,Camera Case / Bag,Tokopedia Official,Paylater,150000,1,7500,142500
+TR0702,4/26/2025,2025,4,Saturday,Kamera,Instax Mini 11,Website,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0702,4/26/2025,2025,4,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0703,4/26/2025,2025,4,Saturday,Kamera,Instax Mini Evo,Website,Paylater,2900000,1,580000,2320000
+TR0703,4/26/2025,2025,4,Saturday,Film,Instax Mini Film (20s),Website,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0704,4/26/2025,2025,4,Saturday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0704,4/26/2025,2025,4,Saturday,Aksesoris,Camera Case / Bag,Surabaya Branch,Transfer Bank,150000,2,0,300000
+TR0705,4/26/2025,2025,4,Saturday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0705,4/26/2025,2025,4,Saturday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,3,0,285000
+TR0706,4/26/2025,2025,4,Saturday,Aksesoris,Acrylic Frame,Shopee Mall,Paylater,50000,1,0,50000
+TR0706,4/26/2025,2025,4,Saturday,Kamera,Instax Wide 300,Shopee Mall,Paylater,1800000,1,0,1800000
+TR0707,4/26/2025,2025,4,Saturday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0707,4/26/2025,2025,4,Saturday,Aksesoris,Camera Case / Bag,Website,Transfer Bank,150000,1,0,150000
+TR0708,4/26/2025,2025,4,Saturday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0708,4/26/2025,2025,4,Saturday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0708,4/26/2025,2025,4,Saturday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0709,4/26/2025,2025,4,Saturday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0709,4/26/2025,2025,4,Saturday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0709,4/26/2025,2025,4,Saturday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,3,7500,142500
+TR0710,4/27/2025,2025,4,Sunday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0710,4/27/2025,2025,4,Sunday,Aksesoris,Acrylic Frame,Surabaya Branch,Kartu Kredit,50000,3,7500,142500
+TR0711,4/27/2025,2025,4,Sunday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0711,4/27/2025,2025,4,Sunday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0712,4/27/2025,2025,4,Sunday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0712,4/27/2025,2025,4,Sunday,Film,Instax Mini Film (20s),Website,Kartu Kredit,185000,2,0,370000
+TR0713,4/27/2025,2025,4,Sunday,Kamera,Instax Wide 300,Jakarta Official Store,Transfer Bank,1800000,1,0,1800000
+TR0713,4/27/2025,2025,4,Sunday,Aksesoris,Acrylic Frame,Jakarta Official Store,Paylater,50000,4,0,200000
+TR0714,4/27/2025,2025,4,Sunday,Aksesoris,Camera Case / Bag,Surabaya Branch,Transfer Bank,150000,2,0,300000
+TR0714,4/27/2025,2025,4,Sunday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0715,4/27/2025,2025,4,Sunday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0715,4/27/2025,2025,4,Sunday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0716,4/27/2025,2025,4,Sunday,Kamera,Instax Mini Evo,Shopee Mall,Paylater,2900000,1,0,2900000
+TR0716,4/27/2025,2025,4,Sunday,Film,Instax Mini Film (10s),Shopee Mall,E-Wallet (Gopay/OVO),95000,3,0,285000
+TR0716,4/27/2025,2025,4,Sunday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,5,37500,712500
+TR0717,4/27/2025,2025,4,Sunday,Film,Instax Square Film (10s),Shopee Mall,Kartu Kredit,150000,1,0,150000
+TR0717,4/27/2025,2025,4,Sunday,Aksesoris,Instax Photo Album,Shopee Mall,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0718,4/27/2025,2025,4,Sunday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,0,2900000
+TR0718,4/28/2025,2025,4,Monday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,0,185000
+TR0719,4/28/2025,2025,4,Monday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0719,4/28/2025,2025,4,Monday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0719,4/28/2025,2025,4,Monday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0720,4/28/2025,2025,4,Monday,Kamera,Instax Mini Evo,Surabaya Branch,Paylater,2900000,1,580000,2320000
+TR0720,4/28/2025,2025,4,Monday,Film,Instax Mini Film (20s),Surabaya Branch,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0721,4/28/2025,2025,4,Monday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0721,4/28/2025,2025,4,Monday,Film,Instax Mini Film (10s),Tokopedia Official,Transfer Bank,95000,2,0,190000
+TR0722,4/28/2025,2025,4,Monday,Kamera,Instax Mini 11,Tokopedia Official,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0722,4/28/2025,2025,4,Monday,Film,Instax Mini Film (20s),Tokopedia Official,E-Wallet (Gopay/OVO),185000,2,18500,351500
+TR0722,4/28/2025,2025,4,Monday,Aksesoris,Acrylic Frame,Tokopedia Official,Kartu Kredit,50000,3,7500,142500
+TR0723,4/29/2025,2025,4,Tuesday,Film,Instax Mini Film (10s),Shopee Mall,Transfer Bank,95000,2,0,190000
+TR0723,4/29/2025,2025,4,Tuesday,Film,Instax Mini Film (20s),Shopee Mall,Transfer Bank,185000,2,0,370000
+TR0723,4/29/2025,2025,4,Tuesday,Aksesoris,Instax Photo Album,Shopee Mall,Transfer Bank,75000,3,0,225000
+TR0724,4/29/2025,2025,4,Tuesday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0724,4/29/2025,2025,4,Tuesday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0724,4/30/2025,2025,4,Wednesday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,5,0,250000
+TR0725,4/30/2025,2025,4,Wednesday,Kamera,Instax Mini 11,Jakarta Official Store,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0725,4/30/2025,2025,4,Wednesday,Film,Instax Mini Film (10s),Jakarta Official Store,Kartu Kredit,95000,1,19000,76000
+TR0725,4/30/2025,2025,4,Wednesday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Paylater,150000,1,7500,142500
+TR0726,4/30/2025,2025,4,Wednesday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,1,0,50000
+TR0726,4/30/2025,2025,4,Wednesday,Kamera,Instax Mini 11,Jakarta Official Store,Kartu Kredit,1100000,1,0,1100000
+TR0727,4/30/2025,2025,4,Wednesday,Aksesoris,Acrylic Frame,Shopee Mall,Paylater,50000,1,0,50000
+TR0727,5/1/2025,2025,5,Thursday,Kamera,Instax Wide 300,Shopee Mall,Paylater,1800000,1,0,1800000
+TR0728,5/1/2025,2025,5,Thursday,Kamera,Instax Mini Evo,Shopee Mall,Kartu Kredit,2900000,1,0,2900000
+TR0728,5/1/2025,2025,5,Thursday,Aksesoris,Camera Case / Bag,Shopee Mall,Transfer Bank,150000,1,0,150000
+TR0729,5/1/2025,2025,5,Thursday,Kamera,Instax Mini 11,Shopee Mall,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0729,5/1/2025,2025,5,Thursday,Film,Instax Mini Film (10s),Shopee Mall,Kartu Kredit,95000,1,19000,76000
+TR0729,5/1/2025,2025,5,Thursday,Aksesoris,Camera Case / Bag,Shopee Mall,Paylater,150000,1,7500,142500
+TR0730,5/1/2025,2025,5,Thursday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0730,5/1/2025,2025,5,Thursday,Film,Instax Mini Film (20s),Website,Transfer Bank,185000,2,0,370000
+TR0731,5/1/2025,2025,5,Thursday,Aksesoris,Acrylic Frame,Website,Paylater,50000,1,0,50000
+TR0731,5/1/2025,2025,5,Thursday,Kamera,Instax Wide 300,Website,Paylater,1800000,1,0,1800000
+TR0732,5/2/2025,2025,5,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0732,5/2/2025,2025,5,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0732,5/2/2025,2025,5,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0733,5/2/2025,2025,5,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0733,5/2/2025,2025,5,Friday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0733,5/2/2025,2025,5,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0734,5/2/2025,2025,5,Friday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0734,5/2/2025,2025,5,Friday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0735,5/3/2025,2025,5,Saturday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0735,5/3/2025,2025,5,Saturday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0735,5/3/2025,2025,5,Saturday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Kartu Kredit,150000,2,0,300000
+TR0736,5/3/2025,2025,5,Saturday,Kamera,Instax Mini 11,Jakarta Official Store,Kartu Kredit,1100000,1,0,1100000
+TR0736,5/3/2025,2025,5,Saturday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0736,5/3/2025,2025,5,Saturday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,5,0,250000
+TR0737,5/3/2025,2025,5,Saturday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0737,5/3/2025,2025,5,Saturday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Kartu Kredit,150000,2,0,300000
+TR0738,5/3/2025,2025,5,Saturday,Kamera,Instax Mini 11,Jakarta Official Store,Kartu Kredit,1100000,1,0,1100000
+TR0738,5/3/2025,2025,5,Saturday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,5,0,250000
+TR0739,5/3/2025,2025,5,Saturday,Kamera,Instax Mini Evo,Jakarta Official Store,Paylater,2900000,1,580000,2320000
+TR0739,5/3/2025,2025,5,Saturday,Film,Instax Mini Film (20s),Jakarta Official Store,E-Wallet (Gopay/OVO),185000,1,9250,175750
+TR0739,5/3/2025,2025,5,Saturday,Aksesoris,Camera Case / Bag,Jakarta Official Store,Kartu Kredit,150000,2,0,300000
+TR0740,5/3/2025,2025,5,Saturday,Kamera,Instax Mini 11,Jakarta Official Store,Kartu Kredit,1100000,1,0,1100000
+TR0740,5/3/2025,2025,5,Saturday,Film,Instax Mini Film (10s),Jakarta Official Store,Transfer Bank,95000,2,0,190000
+TR0740,5/3/2025,2025,5,Saturday,Aksesoris,Acrylic Frame,Jakarta Official Store,Kartu Kredit,50000,5,0,250000
+TR0741,5/4/2025,2025,5,Sunday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0741,5/4/2025,2025,5,Sunday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0741,5/4/2025,2025,5,Sunday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0742,5/4/2025,2025,5,Sunday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0742,5/4/2025,2025,5,Sunday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0742,5/4/2025,2025,5,Sunday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0743,5/4/2025,2025,5,Sunday,Kamera,Instax Mini 11,Surabaya Branch,E-Wallet (Gopay/OVO),1100000,1,0,1100000
+TR0743,5/4/2025,2025,5,Sunday,Film,Instax Mini Film (10s),Surabaya Branch,Kartu Kredit,95000,1,19000,76000
+TR0743,5/4/2025,2025,5,Sunday,Aksesoris,Acrylic Frame,Surabaya Branch,Transfer Bank,50000,1,0,50000
+TR0744,5/4/2025,2025,5,Sunday,Kamera,Instax Mini Evo,Surabaya Branch,Transfer Bank,2900000,1,0,2900000
+TR0744,5/4/2025,2025,5,Sunday,Film,Instax Mini Film (20s),Surabaya Branch,Kartu Kredit,185000,2,0,370000
+TR0744,5/4/2025,2025,5,Sunday,Aksesoris,Camera Case / Bag,Surabaya Branch,Kartu Kredit,150000,1,7500,142500
+TR0745,5/4/2025,2025,5,Sunday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0745,5/4/2025,2025,5,Sunday,Film,Instax Mini Film (20s),Surabaya Branch,Kartu Kredit,185000,2,0,370000
+TR0745,5/4/2025,2025,5,Sunday,Aksesoris,Camera Case / Bag,Surabaya Branch,Kartu Kredit,150000,1,7500,142500
+TR0746,5/4/2025,2025,5,Sunday,Kamera,Instax Mini Evo,Surabaya Branch,Kartu Kredit,2900000,1,0,2900000
+TR0746,5/4/2025,2025,5,Sunday,Film,Instax Mini Film (20s),Surabaya Branch,Kartu Kredit,185000,2,0,370000
+TR0746,5/4/2025,2025,5,Sunday,Aksesoris,Camera Case / Bag,Surabaya Branch,Kartu Kredit,150000,1,7500,142500
+TR0747,5/4/2025,2025,5,Sunday,Kamera,Instax Mini Evo,Surabaya Branch,Transfer Bank,2900000,1,0,2900000
+TR0747,5/4/2025,2025,5,Sunday,Aksesoris,Camera Case / Bag,Surabaya Branch,Transfer Bank,150000,1,7500,142500
+TR0748,5/5/2025,2025,5,Monday,Film,Instax Square Film (10s),Tokopedia Official,E-Wallet (Gopay/OVO),150000,1,0,150000
+TR0748,5/5/2025,2025,5,Monday,Aksesoris,Instax Photo Album,Tokopedia Official,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0748,5/5/2025,2025,5,Monday,Kamera,Instax Wide 300,Tokopedia Official,Paylater,1800000,1,0,1800000
+TR0749,5/5/2025,2025,5,Monday,Film,Instax Square Film (10s),Tokopedia Official,Kartu Kredit,150000,1,0,150000
+TR0749,5/5/2025,2025,5,Monday,Aksesoris,Instax Photo Album,Tokopedia Official,Kartu Kredit,75000,4,0,300000
+TR0750,5/5/2025,2025,5,Monday,Aksesoris,Acrylic Frame,Tokopedia Official,Paylater,50000,1,0,50000
+TR0750,5/5/2025,2025,5,Monday,Kamera,Instax Wide 300,Tokopedia Official,Paylater,1800000,1,0,1800000
+TR0751,5/5/2025,2025,5,Monday,Aksesoris,Camera Case / Bag,Website,Kartu Kredit,150000,1,7500,142500
+TR0751,5/5/2025,2025,5,Monday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0751,5/5/2025,2025,5,Monday,Film,Instax Mini Film (20s),Website,Kartu Kredit,185000,2,0,370000
+TR0752,5/5/2025,2025,5,Monday,Film,Instax Square Film (10s),Tokopedia Official,E-Wallet (Gopay/OVO),150000,1,0,150000
+TR0752,5/5/2025,2025,5,Monday,Aksesoris,Instax Photo Album,Tokopedia Official,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0752,5/5/2025,2025,5,Monday,Kamera,Instax Wide 300,Tokopedia Official,Paylater,1800000,1,0,1800000
+TR0753,5/5/2025,2025,5,Monday,Film,Instax Square Film (10s),Tokopedia Official,Kartu Kredit,150000,1,0,150000
+TR0753,5/5/2025,2025,5,Monday,Aksesoris,Instax Photo Album,Tokopedia Official,Kartu Kredit,75000,4,0,300000
+TR0753,5/5/2025,2025,5,Monday,Aksesoris,Acrylic Frame,Tokopedia Official,Paylater,50000,1,0,50000
+TR0754,5/5/2025,2025,5,Monday,Kamera,Instax Wide 300,Tokopedia Official,Paylater,1800000,1,0,1800000
+TR0754,5/5/2025,2025,5,Monday,Aksesoris,Camera Case / Bag,Tokopedia Official,Kartu Kredit,150000,1,7500,142500
+TR0755,5/5/2025,2025,5,Monday,Kamera,Instax Mini Evo,Website,Kartu Kredit,2900000,1,0,2900000
+TR0755,5/5/2025,2025,5,Monday,Film,Instax Mini Film (20s),Website,Kartu Kredit,185000,2,0,370000
+TR0756,5/5/2025,2025,5,Monday,Film,Instax Square Film (10s),Tokopedia Official,E-Wallet (Gopay/OVO),150000,1,0,150000
+TR0756,5/5/2025,2025,5,Monday,Aksesoris,Instax Photo Album,Tokopedia Official,E-Wallet (Gopay/OVO),75000,4,0,300000
+TR0756,5/5/2025,2025,5,Monday,Kamera,Instax Wide 300,Tokopedia Official,Paylater,1800000,1,0,1800000
